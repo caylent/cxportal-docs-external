@@ -5,7 +5,7 @@ Use the **Agents** page to see every agent in your instance, check which agents 
 ## Before You Begin
 
 * You need an ACGR role to open the **Agents** page: **ACGR Reader**, **ACGR Editor**, or **ACGR Admin**.
-* To assign, reassign, or remove agents, you need permission to manage agent assignments. Without it, you can view the page, but you cannot select agents and the actions are disabled. [VERIFY: which ACGR roles include the permission to manage agent assignments — not defined in this release's diff]
+* To assign, reassign, or remove agents, you need permission to manage agent assignments. Without it, you can view the page, but you cannot select agents and the actions are disabled. 
 * At least one Traffic Distribution Group must exist before you can assign agents (see [**Managing Traffic Distribution Groups**](managing-traffic-distribution-groups-tdgs.md)).
 
 ***
@@ -26,7 +26,7 @@ The heading shows the number of agents that match your current filters, for exam
 You can sort by clicking the **Name**, **Username**, **Status**, or **TDG** column headers. The table is sorted by **Name** by default. Sorting is not case-sensitive.
 
 !!! info ""
-    **Info:** You can also open this page from the Dashboard. Click **Assign** on the unassigned agents card to open the **Agents** page with the **Unassigned** status filter already applied. [VERIFY: the card's label on the Dashboard — the code calls it the "Unassigned Agents" card; the docs call it **Agent Summary**]
+    **Info:** You can also open this page from the Dashboard. Click **Assign** on the unassigned agents card to open the **Agents** page with the **Unassigned** status filter already applied. 
 
 
 ***
@@ -89,7 +89,7 @@ A confirmation message, for example "Agents (3) queued for removal.", appears wh
 
 ### When Changes Appear
 
-Assignments and removals are queued and applied asynchronously. The table does not update immediately; the **Status** and **TDG** columns update when the agents list refreshes. [VERIFY: refresh interval — a code comment in this release references a 60-second refetch]
+Assignments and removals are queued and applied asynchronously. The table does not update immediately; the **Status** and **TDG** columns update when the agents list refreshes. 
 
 Actions apply only to selected agents that match your current search and filters.
 
