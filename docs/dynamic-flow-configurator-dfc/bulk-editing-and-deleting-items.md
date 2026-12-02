@@ -42,6 +42,7 @@ Before you can bulk edit or bulk delete:
 * **500-item maximum.** A single bulk edit or bulk delete can cover up to 500 items. Larger submissions are rejected.
 * **Three fields can't be bulk edited.** The item's primary field, the schedule (hours of operation) field, and the closure field are shown read-only in the **Bulk Edit** modal with a note that they must be edited on individual items. All other fields, including references and Amazon Connect resources, can be bulk edited.
 * **Selection follows the filter.** The header select-all checkbox selects every item currently shown. If the active filter matches more items than are shown, a banner lets you select all matching items.
+* **Selection is kept when column filters change.** Items you selected stay selected when you change or clear a column filter, even if the filter now hides them. Items you select under a new filter are added to your earlier selection, and a bulk edit or delete applies to every selected item, including hidden ones. Switching to a different entity starts a fresh selection.
 * **Bulk delete is all-or-nothing on references.** If any selected item still has inbound references, the whole submission is blocked before a change request is created — including the items that aren't referenced.
 * **Changes apply after approval.** Bulk edits and deletes route through the standard DFC change-request flow. Nothing changes until the request (or an item within it) is approved.
 * **Copies skip existing items and can't be reverted.** When you copy items to another entity, items that already exist in the target are skipped. A copy can't be reverted from the audit log — delete the copied items from the target entity instead.
@@ -59,7 +60,7 @@ Start every bulk action by selecting items in the entity's items view.
 3. If your filter matches more items than are shown, a banner appears offering **Select all \[N] items matching the filter**. Click it to include every matching item.
 4. A bulk-action toolbar appears above the table showing the selection count — **Bulk Edit: \[N]** — with **Bulk Edit**, **Delete**, and **Clear** actions.
 
-**Note:** Click **Clear** to deselect everything and hide the toolbar.
+**Note:** Changing or clearing a column filter doesn't clear your selection — the toolbar count and the **Bulk Edit** modal include items the current filter hides. Click **Clear** to deselect everything and hide the toolbar.
 
 ***
 

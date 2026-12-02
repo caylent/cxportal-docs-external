@@ -47,6 +47,21 @@ Use the following steps to add tags to an individual article or bulk add tags to
 
 ***
 
+### Edit Tags on the Article Details Page <a href="#edit-tags-article-details" id="edit-tags-article-details"></a>
+
+The article details page always shows a **Tags** card, even when the article has no tags. If you have Admin permissions, you can edit an article's tags from this card:
+
+1. Open **CxPortal**.
+2. On the left menu, expand **Knowledge Management** and then click **Articles**.
+3. Click an article title to open its details page.
+4. In the **Tags** card, click the article's tags, or click **Add tag +** if the article has no tags yet.
+5. Select the checkbox of each tag the article should have, or add a new tag as described in [Add Tags](#add-tags). To remove a tag from the article, clear its checkbox.
+6. Click **Apply**.
+
+If you don't have Admin permissions, the **Tags** card lists the article's tags, or shows **No tags** when the article has none.
+
+***
+
 ### Remove Tags <a href="#delete-tags" id="delete-tags"></a>
 
 Use the following steps to remove tags on an individual article or bulk remove tags on multiple articles at once:
