@@ -22,7 +22,7 @@ You can switch between the Connect instances configured for your organization at
 
 ### Instance groups
 
-If your instances are organized into instance groups, the **Switch Instance** window that opens from the **Current Instance** card on the CxPortal home page lists your instances under a heading for each group, along with the number of instances in that group. [VERIFY: where instance groups are set up and who can manage them — not from this diff]
+If your instances are organized into instance groups, the **Switch Instance** window that opens from the **Current Instance** card on the CxPortal home page lists your instances under a heading for each group, along with the number of instances in that group. 
 
 - Instances that don't belong to any group are listed under **Ungrouped**.
 - An instance that belongs to more than one group is listed only once.
