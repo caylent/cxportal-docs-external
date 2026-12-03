@@ -48,6 +48,9 @@ Use the following steps to add a single article to a Knowledge Base:
 9. (Optional) To tag the article, in the **Tags** card on the right, click **Add tag +** and add your tags. You can add up to 50 tags to an article. See [Tag Restrictions](managing-tags.md#tag-restrictions) for more information.
 10. Once you add your content, click **Create Document**.
 
+!!! info ""
+    When CxPortal displays an .html article, such as in the content preview or on the article details page, it shows the article as formatted content but removes the article's own styling and interactive elements: `<style>` and `<link>` tags, inline `style` and `class` attributes, scripts, and form controls such as buttons, inputs, and text areas. Links set to open in a new tab still open in a new tab. Only the display is affected; the article file isn't changed.
+
 If you added tags or a contact flow association, the article details page shows their sync status while CxPortal applies them in Connect:
 
 * **Syncing tags and flow association to Connect.** The sync is in progress. This usually takes a few seconds.
