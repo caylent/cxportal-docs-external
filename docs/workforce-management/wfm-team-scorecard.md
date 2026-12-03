@@ -12,7 +12,7 @@ The **Team Scorecard** page shows scheduled vs. actual adherence for all agents 
 - Ribbon rows include agents with nothing scheduled on the selected day; those rows report a reason in place of a percentage. 
 - Schedule data refreshes from Connect FCS roughly every 15 minutes, so a just-published shift change may lag; check the stream-health indicator for freshness
 - The grace tolerance comes from the instance's **Adherence grace minutes** setting and cannot be changed in the UI
-- Gaps in the event stream render as No data (gap) rather than as adherence verdicts
+- Gaps in the event stream render as No data rather than as adherence verdicts
 - Historical days are limited by the 90-day event-history retention
 - A failed refresh does not clear the scorecard — the last successful load stays on screen behind a Refresh failed banner until the next reload succeeds
 
