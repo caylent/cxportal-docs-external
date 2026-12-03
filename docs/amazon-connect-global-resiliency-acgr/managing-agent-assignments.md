@@ -98,8 +98,7 @@ Actions apply only to selected agents that match your current search and filters
 ## Troubleshooting
 
 | Problem                                                    | Cause                                                                  | Solution                                                                                                   |
-| ---------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| The page shows "Couldn't load agents."                     | The agents list could not be loaded.                                   | [GAP: recovery steps when the agents list fails to load — Source needed: SME / support]                    |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------                             
 | You cannot select agents, or the action buttons are disabled. | You don't have permission to manage agent assignments.              | Ask your administrator for an ACGR role that allows managing agent assignments.                            |
 | The **Assign** button stays disabled after you choose a TDG. | Every selected agent is already on that TDG.                         | Choose a different TDG, or change your selection.                                                           |
 | An agent's status or TDG has not changed after an action.  | Changes are queued and applied asynchronously.                         | Wait for the agents list to refresh.                                                                        |
