@@ -125,7 +125,7 @@ Agent Status, Team Scorecard, Agent Scorecard, Forecast, Capacity, and Schedulin
 
 ## Settings Reference
 
-The **Settings** page (*Instance-level configuration for WFM views*) shows the instance's Workforce Management configuration. With the WFM Program Dashboard write or admin permission, you can edit the **Program Dashboard default Group By** and **Time-off estimate activities** cards; **Performance thresholds** and **Display defaults** stay read-only (thresholds are edited from the Program Dashboard's gear). Without that permission, the page reads *These settings are read-only for you.* [VERIFY: the Settings menu entry's visibility was not changed in this release — the page is still documented as appearing only for the Workforce Management admin permission] See [Reviewing Workforce Management Settings](wfm-settings.md).
+The **Settings** page (*Instance-level configuration for WFM views*) shows the instance's Workforce Management configuration. With the WFM Program Dashboard write or admin permission, you can edit the **Program Dashboard default Group By** and **Time-off estimate activities** cards; **Performance thresholds** and **Display defaults** stay read-only (thresholds are edited from the Program Dashboard's gear). Without that permission, the page reads *These settings are read-only for you.* See [Reviewing Workforce Management Settings](wfm-settings.md).
 
 | Card | Contents |
 | --- | --- |
