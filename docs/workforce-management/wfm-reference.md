@@ -93,13 +93,13 @@ The table exports via **Export CSV** in the page header.
 
 ## Time Off Reference
 
-**Summary tiles:** **Out today** · **Out in range** (agents on approved leave, with hours) · **Pending** (All dates) · **Approved** · **Denied** · **Cancelled** (In selected range). The status tiles filter the table.
+**Summary tiles:** **Out today** · **Out on selected dates** (agents on approved leave, with hours) · **Pending** (All dates on the All range, In selected range otherwise) · **Approved** · **Denied** · **Cancelled** (In selected range). The status tiles filter the table.
 
-**Table columns:** **Agent** · **Category** · **Dates** · **Duration** · **Status** · **Submitted** · **Supervisor** · **Decided** · **Last changed** · **Staffing group**. **Supervisor** and **Staffing group** appear when requests carry staffing groups; **Decided**, **Last changed**, and **Staffing group** appear when the table has room. With staffing groups, requests are listed under one row per staffing group. Every column sorts both ways; **Default order** groups Pending, Approved, Denied, then Cancelled, soonest start first.
+**Table columns:** **Agent** · **Category** · **Dates off** · **Duration** · **Status** · **Submitted** · **Supervisor** · **Decided** · **Last changed** · **Staffing group**. **Supervisor** (the agent's Connect Supervisor tag) appears when any agent in the table has one, and **Staffing group** when requests carry staffing groups; **Decided**, **Last changed**, and **Staffing group** appear when the table has room. With staffing groups, requests are listed under one row per staffing group. Every column sorts both ways; **Default order** groups Pending, Approved, Denied, then Cancelled, soonest start first.
 
 **Statuses:** **Pending** · **Approved** · **Denied** · **Cancelled** (shown in neutral grey — a withdrawn request is not a refusal)
 
-**Filters panel:** **Date range** (All · Today · Next 7d · Next 30d · Custom) · **Decided on** (Today · Pick a day, up to 89 days back) · **Group Filters** · **Agents** · **Status** · **Category**
+**Filters panel:** **Dates off** (All · Today · Next 7d · Next 30d · Custom) · **Decided on** (Today · Pick a day, up to 89 days back) · **Group Filters** · **Agents** · **Status** · **Category**
 
 **Forecast and coverage** (closed on arrival, below the table): the per-day chart — **Forecasted coverage per day** where the forecast reaches the range, otherwise **Agents off per day**; clicking a day filters the table to it — and **Headroom by forecast group** (**Day** · **Approved** · **Pending (est.)** · **Headroom** · **If pending approved**).
 
@@ -145,7 +145,7 @@ Metric labels across Workforce Management carry an information icon. Clicking it
 | **Team Scorecard** | Team Adherence Today (Team Adherence for Range) · On Schedule Now |
 | **Forecast, Capacity, and Scheduling** | Forecasted Agents · Scheduled Agents · Forecast vs Scheduled · Volume Forecast · Occupancy · Available Agents · Scheduled vs Available · Understaffed windows (banner) |
 | **Program Dashboard** | Total Agents Active · Scheduled Adherence · Schedule Conformance · Adherence % · Conformance % · the Group Performance status column |
-| **Time Off** | Out today · Out in range (how the hours are counted) |
+| **Time Off** | Out today · Out on selected dates (how the hours are counted) |
 
 ## Filter Dimensions
 
@@ -163,7 +163,7 @@ Each value shows the number of agents matching it when the instance reports coun
 
 ## Remembered View Preferences
 
-Agent Status, Team Scorecard, Agent Scorecard, Forecast, Capacity and Scheduling, and the Program Dashboard remember the time zone and group filters you last used, and Agent Status also remembers the ordering. Time Off remembers the group filters, leave categories, and table ordering. Preferences are held per viewer, per Amazon Connect instance, and per page, so switching instance switches preferences with it.
+Team Scorecard, Agent Scorecard, Forecast, Capacity and Scheduling, and the Program Dashboard remember the time zone and group filters you last used. Agent Status remembers the group filters and the ordering, and always reads its days in the instance's time zone. Time Off remembers the group filters, leave categories, and table ordering. Preferences are held per viewer, per Amazon Connect instance, and per page, so switching instance switches preferences with it.
 
 Where a page's address names a time zone, a filter, or a drill-in scope, the address wins over the remembered preference — a shared link shows its recipient what the sender saw. Pages that carry no preference yet open in the instance's default time zone, and in the browser's time zone where the instance names none.
 

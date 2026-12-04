@@ -25,7 +25,7 @@ The **Agent Scorecard** page shows per-agent adherence and activity KPIs for a d
 2. Select the agent from the matching results.
 3. In the Filters panel under **Range**, choose a date range: **Today**, **7d**, **30d**, or **Custom**. The Filters panel also offers a Routing Profile filter.
    - For **Custom**, click a start date in the calendar, then click an end date.
-4. (Optional) In the Filters panel's **Timezone** dropdown, choose the time zone to read the day in. The scorecard opens in the Amazon Connect instance's time zone, and your choice is remembered for your next visit. The Adherence Timeline's hours, segment details, and event markers all follow it.
+4. (Optional) In the Filters panel's **Timezone** dropdown, choose the time zone to read the day in. The scorecard opens in the Amazon Connect instance's time zone, and your choice is remembered for your next visit. The Adherence Timeline's hours, segment details, and out-of-adherence details all follow it.
 
 You can also land on this page with an agent pre-selected by following a drill-in link.
 
@@ -47,6 +47,8 @@ Each column has two tracks — **Top: Scheduled · Bottom: Actual**:
 
 - The scheduled track shows the planned activities (for example **Work**, **Break**, **Lunch**)
 - The actual track shows what the agent actually did (for example **Available**, **Break**, **Lunch**, **Offline**)
+
+Time out of adherence is marked, in the **Out of adherence / min** color, in a strip above the tracks. Hover a marked stretch, or move to it with the keyboard, to see **Out of adherence**, the reason for the event (or *Out of adherence* when no reason is recorded), and its time range.
 
 The legend defines the colors: **Productive**, **Non-productive**, **Offline**, and **Out of adherence / min**.
 
