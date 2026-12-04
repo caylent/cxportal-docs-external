@@ -16,8 +16,9 @@ On the articles page you can see all of the articles within your Knowledge Base 
 * **Modified By**: This column displays the user who last updated the article.
 * **Tags**: This column displays the tags on the article.
 * **Summary:** This column displays the AI summary of the article contents.
+* **Thumbs Up** and **Thumbs Down**: These columns appear when usage metrics are shown, and display how many thumbs-up and thumbs-down ratings agents gave the article in the selected date range. See [Review Usage Metrics and Agent Feedback](#review-usage-metrics-and-agent-feedback).
 
-You can sort the list by **Article Title**, **Path**, **Knowledge Base**, **Association**, **Last Updated**, or **Modified By**. To resize a column, drag the right edge of its header and double-click the edge to restore the column's default width.
+You can sort the list by **Article Title**, **Path**, **Knowledge Base**, **Association**, **Last Updated**, or **Modified By**, and by **Thumbs Up** or **Thumbs Down** when usage metrics are shown. To resize a column, drag the right edge of its header and double-click the edge to restore the column's default width.
 
 ***
 
@@ -122,6 +123,34 @@ Articles that are new or updated will automatically generate an AI summary. To v
 2. On the left menu, expand **Knowledge Management** and then click **Articles**.
 3. On the articles list page, the Summary column shows the AI generated summary for each article.
 4. To regenerate the AI summary, select an **article title** and then click **Regenerate Summary** on the article details page.
+
+***
+
+### Review Usage Metrics and Agent Feedback
+
+Usage metrics and agent feedback show how agents rated your articles. They are available only on instances where article feedback is set up; on other instances the **Show Usage Metrics** option and the **Agent Feedback** card don't appear. [VERIFY: how article feedback is set up for an instance] [GAP: how agents rate an article and leave a comment, and what marks feedback as needing review — Source needed: SME]
+
+To show usage metrics on the articles list:
+
+1. Open **CxPortal**.
+2. On the left menu, expand **Knowledge Management** and then click **Articles**.
+3. In the upper right corner of the screen, click **Actions**.
+4. Under **View**, click **Show Usage Metrics**. The **Thumbs Up** and **Thumbs Down** columns appear in the list, and a date range control appears in the filters on the left side of the screen, set to **Last 14 days**.
+5. (Optional) In the date range control, choose **Last 7 days**, **Last 14 days**, or **Last 30 days**, or pick a custom range of up to 30 days.
+6. (Optional) To list only the articles that need review, in the **Review Status** filter, select **Needs review**. Select **All articles** to list every article again. [VERIFY: an article is listed under **Needs review** when it has agent feedback that needs review]
+7. To hide the metrics, click **Actions** and then **Hide Usage Metrics**. Hiding the metrics also clears the **Review Status** filter.
+
+The date range and the **Review Status** selection are kept when you return to the articles list; a preset range such as **Last 14 days** always counts back from today. If you don't have Admin permissions, the **Actions** menu shows only the **View** section.
+
+If the metrics can't be loaded, a notification reads *Could not load usage metrics:* followed by the reason. If the articles needing review can't be loaded, a notification reads *Could not load articles needing review:* followed by the reason, and the **Review Status** filter returns to **All articles**.
+
+To review the feedback on an article:
+
+1. On the articles list page, select the article title.
+2. On the right side of the screen, the **Agent Feedback** card shows the article's thumbs-up and thumbs-down totals and lists each piece of feedback: the rating, the agent's name, the date, the agent's comment when there is one, and the contact it was given on (*Contact* followed by the contact ID).
+3. Feedback that needs review is marked **Needs review**. If you have Admin permissions, click **Mark reviewed** to clear it. Reviewed feedback reads *Reviewed by* followed by the reviewer and the date.
+
+The card shows *No agent feedback yet.* when no agent has rated the article, and *Could not load feedback.* when the feedback can't be loaded.
 
 ***
 

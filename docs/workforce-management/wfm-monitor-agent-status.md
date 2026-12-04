@@ -22,7 +22,8 @@ The **Agent Status** page shows live agent status, distribution, and schedule ad
 - **% of day completed** is blank when nothing is rostered for the agent, when the whole day is time off, or when the roster total needed to work it out is not in the response 
 - Ordering by **Agent**, **Adherence %**, or **% of day completed** is applied across the whole roster rather than only the visible page
 - Agents with no figure sort to the bottom in both directions, so neither end of the table is filled with absences
-- The time zone, group filters, and chosen ordering are remembered per page, per instance, and per user; a link that names a time zone, filter, or sort wins over what was remembered
+- The group filters and chosen ordering are remembered per page, per instance, and per user; a link that names a filter or sort wins over what was remembered
+- Days run midnight to midnight in the Amazon Connect instance's time zone, not your browser's. The day you view, today's live view, the out-of-adherence figures, and the CSV and PDF exports all use that zone, and the page has no time zone picker
 - On a previous day the live columns (In status, Next (scheduled), and the contact count) and the Prev/Next pager are replaced by a day summary — the page does not refresh itself and the day arrives as a single response
 - Group Filters on a previous day use today's group membership; the historical endpoint cannot filter by group
 - Previous days are bounded by the 90-day agent-interval retention, and some instances cannot serve them at all
@@ -31,7 +32,7 @@ The **Agent Status** page shows live agent status, distribution, and schedule ad
 
 ### Reading the Status Summary
 
-The top of the page shows the status mix, an adherence summary, and a By routing profile breakdown, separated by horizontal rules:
+The top of the page shows the status mix, an adherence summary, and a By routing profile breakdown, separated by horizontal rules. Beside the summary heading, the page names the time zone its days are in — for example *Days in Central Time (CT)*.
 
 - **Current status** — A status donut with the total agent count in the center and the caption **Current status** beneath it, beside a status table that fills the rest of the row. The table has the columns **Status**, **Agents**, and **Share** — one row per current status (for example Offline). Click a row to filter the table to that status.
 - **Adherence · Today** — Adherence across the same agents, full width: a headline percentage reading *n% in adherence*, the count of evaluated agents beneath it (for example *3 of 8 evaluated agents*), a stacked bar, and a legend of **In adherence**, **Out of adherence**, and **No data** with the agent count for each. Click a legend entry to filter the table to those agents.
