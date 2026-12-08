@@ -17,7 +17,7 @@ On the articles page you can see all of the articles within your Knowledge Base 
 * **Tags**: This column displays the tags on the article.
 * **Summary:** This column displays the AI summary of the article contents.
 
-You can sort the list by **Article Title**, **Path**, **Knowledge Base**, **Association**, **Last Updated**, or **Modified By**.
+You can sort the list by **Article Title**, **Path**, **Knowledge Base**, **Association**, **Last Updated**, or **Modified By**. To resize a column, drag the right edge of its header and double-click the edge to restore the column's default width.
 
 ***
 
@@ -47,6 +47,8 @@ Use the following steps to add a single article to a Knowledge Base:
 8. (Optional) To associate the article with a contact flow, in the **Flow Association** card on the right, select a contact flow from the **Association** dropdown.
 9. (Optional) To tag the article, in the **Tags** card on the right, click **Add tag +** and add your tags. You can add up to 50 tags to an article. See [Tag Restrictions](managing-tags.md#tag-restrictions) for more information.
 10. Once you add your content, click **Create Document**.
+
+When CxPortal displays an .html article, such as in the content preview or on the article details page, it shows the article as formatted content but removes the article's own styling and interactive elements: `<style>` and `<link>` tags, inline `style` and `class` attributes, scripts, and form controls such as buttons, inputs, and text areas. Links set to open in a new tab still open in a new tab. Only the display is affected; the article file isn't changed.
 
 If you added tags or a contact flow association, the article details page shows their sync status while CxPortal applies them in Connect:
 
