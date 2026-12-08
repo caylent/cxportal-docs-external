@@ -13,8 +13,7 @@ For what you can read in release notes, see [Viewing Release Notes](viewing-rele
 
 - A recipient list can include at most 100 users
 - You can add only active users from your company; deactivated users are not offered
-- [GAP: whether users who exist only in your identity provider, and have no CxPortal user record, can be added as recipients — Source needed: SME]
-- [GAP: which emails recipients receive and when they are sent — Source needed: SME]
+
 
 ## Step-by-Step Instructions
 
