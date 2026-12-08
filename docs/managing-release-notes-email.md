@@ -51,6 +51,6 @@ When the list saves, you see *Release notes recipients saved*.
 | Problem | What to do |
 | --- | --- |
 | The page shows **Could not load release notes subscriptions** | Click **Retry**. |
-| The page shows *Could not load company users.* | Reload the page. [VERIFY: recommended action] |
+| The page shows *Could not load company users.* | Reload the page. |
 | You see *Failed to save release notes recipients* | Your changes were not saved. Click **Save Changes** again. |
 | **Save Changes** stays unavailable | Check that you have made a change, that the list has no more than 100 users, and that you have the admin permission. |
