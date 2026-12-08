@@ -187,6 +187,9 @@ In the items table the field shows the application and alias IDs separated by a 
     • Prompt
     • Phone Number
     • Lex Bot
+    • User (Agent)
+
+    When you open an Amazon Connect Resource field's picker, type at least two characters in the **Type to search...** box to search the resources on your Amazon Connect instance by name. Searches use the first 25 characters of what you type. When a search returns 100 or more matches, the picker shows *Showing the first 100 matches. Keep typing to narrow the results.* If CxPortal doesn't have permission to search that resource type on your instance, the picker shows a message explaining the missing permission instead of the results. [VERIFY: exact wording of the missing-permission message — it is returned by the server, not defined in the UI code; the PR describes it as a stack update message]
 
     An Amazon Connect Resource field shows **None** when it has no resource. To clear a selected resource, open the field's resource picker and click **None** at the top of the list; the field is saved with no value. If the field is required, you can't save while it is set to **None**. You can also set a field's default value to **None** in the entity's defaults.
 
