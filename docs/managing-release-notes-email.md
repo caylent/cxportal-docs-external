@@ -6,7 +6,7 @@ For what you can read in release notes, see [Viewing Release Notes](viewing-rele
 
 ## Before You Begin
 
-- To open the **Notifications** page, you need a release notes subscriptions reader or admin permission [VERIFY: permission display names in Access Management — the code names them `release-notes-subscriptions-reader` and `release-notes-subscriptions-admin`]
+- To open the **Notifications** page, you need a release notes subscriptions reader or admin permission.
 - Only users with the admin permission can change the recipient list; with the reader permission, you can view it
 
 ## Limits and Constraints
