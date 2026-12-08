@@ -47,7 +47,7 @@ Click **+ Filter** in the Filters panel to narrow the dashboard to specific grou
 3. Read each row against the Adherence status thresholds: On Target ≥ 92% · At Risk 80–92% · Below Target < 80%.
 4. (Optional) In a row's Actions menu, click **View agents** to list the group's agents, then click an agent to open their Agent 360 profile.
 
-The table opens grouped by the instance's default Group by when that dimension is offered and has values [VERIFY: where the instance's default Group by is configured — the Settings page does not list it]. Otherwise it opens grouped by **Staffing Group** where the instance reports it with values, and otherwise by the first dimension that has values.
+The table opens grouped by the instance's default Group by when that dimension is offered and has values. Otherwise it opens grouped by **Staffing Group** where the instance reports it with values, and otherwise by the first dimension that has values.
 
 !!! info ""
 
