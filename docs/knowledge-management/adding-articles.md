@@ -125,6 +125,22 @@ Articles that are new or updated will automatically generate an AI summary. To v
 
 ***
 
+### Reply to Agent Feedback
+
+The **Agent Feedback** card on the article details page lists the thumbs-up and thumbs-down feedback agents have left on the article. Replies to a feedback item are shown below it, each with the author's name, whether the author is an **Agent** or an **Admin**, and the date.
+
+1. Open **CxPortal**.
+2. On the left menu, expand **Knowledge Management** and then click **Articles**.
+3. Select the **article title** to open the article details page.
+4. In the **Agent Feedback** card, click **Reply** under the feedback item.
+5. Write your reply in the **Reply to** box. Replies can be up to 2000 characters.
+6. Click **Send reply**, or click **Cancel** to close the box without sending.
+
+!!! info ""
+    The **Reply** option appears only if you have the same permission that lets you edit articles [VERIFY: user-facing role name for the KM writer permission]. If the reply can't be sent, an error message appears and your reply stays in the box.
+
+***
+
 ### Delete Articles
 
 You can delete individual articles or multiple articles at once. To delete articles:

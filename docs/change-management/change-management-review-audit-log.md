@@ -29,7 +29,8 @@ Columns: a selection checkbox, **Change Type**, **Bulk** (a Bulk (n) badge on bu
 1. Click the row menu (**Open menu**) on a record.
 2. Click **Review change** (or **Review bulk change** on a record with a **Bulk (n)** badge).
 3. The **Audit Log Record Details** dialog shows:
-    - **Change Type**, **Status**, **Item**, **Requester**, **Requester ID**, **Creation Date**, **Scheduled?**, **Connect Change**, and **Is Bulk Request?** (bulk records only)
+    - **Change Type**, **Status**, **Item**, **Requester**, **Requester ID**, **Creation Date**, **Applied Date** (scheduled changes only — see below), **Scheduled?**, **Connect Change**, and **Is Bulk Request?** (bulk records only)
+    - **Applied Date** is the date a scheduled change was applied [VERIFY: code records when the audit row was written after the change succeeded]. It appears only on single (non-bulk) records with the status **Original** that were scheduled. It isn't shown on older records where the applied date wasn't recorded, or where it can't be told apart from the record's creation, approval, or revert date.
     - For single records: a **Before State** / **After State** diff. Added fields are marked **+**, changed fields **~**, deleted fields **-**, with summary badges (e.g. **+2 added**, **~1 changed**). 
     - For bulk records: a **Change Summary** (e.g. "3 records affected") with counts per record type. When the summary lists **Affected records**, each record shows its stored name, or its record key when no name is available. If names are returned for only some of the records, the list notes "Some names aren't shown." Click **View Individual Records** to step through each underlying record's diff. **Item** is shown for each individual record, not for the bulk record as a whole.
 4. Click **Close** when finished.
