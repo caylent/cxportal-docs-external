@@ -21,7 +21,7 @@
 2. Check the box next to each agent you want to export. The **Bulk Actions** toolbar appears above the table.
 3. Click **Export Selected** in the toolbar.
 
-The file downloads as a spreadsheet you can open in Microsoft Excel or a similar application.
+The file downloads as a spreadsheet you can open in Microsoft Excel or a similar application. Both **Export All** and **Export Selected** download a .csv file named with the date and time of the export in your local time, down to the second: `agents_export_YYYY-MM-DD_T-HH-mm-ss.csv` (for example, `agents_export_2026-12-10_T-14-30-05.csv`). Because the name includes seconds, each export gets its own file name.
 
 !!! info ""
     **Info:** When you export a selection, all checked agents are included regardless of which filter is currently active.

@@ -43,7 +43,8 @@ The Users page lets you manage your users and their assigned roles within your o
 The user detail page shows:
 
 - **User Details** — the user's Email and Login Method (for example, "Password: Confirmed"), with the actions Change Role, Edit Profile, Reset Password, Deactivate User, and Delete User.
-- **Instances** — The Instances table shows a list of instances the user can access. Use the search bar on the right side of the Instances table to search for a specific instance.
+- **Instances** — The **Instances** panel lists the instances the selected role grants, arranged by your company's instance groups. Click a group heading to expand or collapse it; instances that aren't in a group are listed under **Ungrouped**. Use the **Search instance name** box at the top of the panel to search for a specific instance. If the role has no instances, the panel shows "This role has no instances."
+- **Module permissions** — Next to the Instances panel, a read-only table shows the role's permissions for the scope you select. Click **Global** at the top of the Instances panel to see the role's global permissions, or click an instance to see the role's permissions on that instance. The table lists each **Module** and its **Module Permissions**; a module the role has no permission for shows **None**. If the role is disabled for the user, the table notes "This role is disabled and does not grant access."
 
 ### Change a Role
 
