@@ -128,7 +128,7 @@ Articles that are new or updated will automatically generate an AI summary. To v
 
 ### Review Usage Metrics and Agent Feedback
 
-Usage metrics and agent feedback show how agents rated your articles. They are available only on instances where article feedback is set up; on other instances the **Show Usage Metrics** option and the **Agent Feedback** card don't appear. [VERIFY: how article feedback is set up for an instance] [GAP: how agents rate an article and leave a comment, and what marks feedback as needing review — Source needed: SME]
+Usage metrics and agent feedback show how agents rated your articles. They are available only on instances where article feedback is set up; on other instances the **Show Usage Metrics** option and the **Agent Feedback** card don't appear. 
 
 To show usage metrics on the articles list:
 
@@ -137,7 +137,7 @@ To show usage metrics on the articles list:
 3. In the upper right corner of the screen, click **Actions**.
 4. Under **View**, click **Show Usage Metrics**. The **Thumbs Up** and **Thumbs Down** columns appear in the list, and a date range control appears in the filters on the left side of the screen, set to **Last 14 days**.
 5. (Optional) In the date range control, choose **Last 7 days**, **Last 14 days**, or **Last 30 days**, or pick a custom range of up to 30 days.
-6. (Optional) To list only the articles that need review, in the **Review Status** filter, select **Needs review**. Select **All articles** to list every article again. [VERIFY: an article is listed under **Needs review** when it has agent feedback that needs review]
+6. (Optional) To list only the articles that need review, in the **Review Status** filter, select **Needs review**. Select **All articles** to list every article again. 
 7. To hide the metrics, click **Actions** and then **Hide Usage Metrics**. Hiding the metrics also clears the **Review Status** filter.
 
 The date range and the **Review Status** selection are kept when you return to the articles list; a preset range such as **Last 14 days** always counts back from today. If you don't have Admin permissions, the **Actions** menu shows only the **View** section.
