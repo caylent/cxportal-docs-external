@@ -38,6 +38,17 @@ The target search counts as one active filter, and **Refresh data** reloads its 
 
 > **Warning:** Cancelling a scheduled change means it will not execute at its scheduled date.
 
+## Exporting Scheduled Changes
+
+1. In the left sidebar, click **Change Management** > **Scheduled Changes**.
+2. (Optional) Narrow the list with the **Filters** panel, the target search, or the **Search by keyword...** box. The export contains the scheduled changes currently listed, in the order shown in the table.
+3. Click **Export Scheduled Changes** in the page header.
+
+The file is named `scheduled-changes-export-<YYYY-MM-DD>.csv` and includes the columns **Change Type**, **Target**, **Description**, **Requester**, **Approver**, and **Scheduled Date**. For a bulk change, **Change Type** includes the record count, for example *(Bulk: 4)*. Empty cells export as a dash (**—**).
+
+!!! info ""
+    **Export Scheduled Changes** appears once the list has loaded, and is unavailable when no scheduled changes match the current filters.
+
 # Updating a Record's Description
 
 Records on all three pages have an editable description.

@@ -162,3 +162,7 @@ You can delete individual articles or multiple articles at once. To delete artic
 2. On the left menu, expand **Knowledge Management** and then click **Articles**.
 3. The articles list page shows all your articles and their associated Knowledge Base. Select the checkbox next to the article(s) you want to delete.
 4. In the Bulk Actions pop up, click **Delete**.
+5. Confirm the deletion. When you delete more than one article, the **Delete <n> Articles** dialog lists each selected article with its **Article Name** and **Knowledge Base**. (Optional) Expand **Change Request Details** to add change request information.
+6. Click **Delete Articles** (**Delete article** when only one article is selected), or **Cancel** to keep the articles.
+
+After a delete from the Bulk Actions pop up, the **Delete Results** dialog shows the outcome for each article — **Deleted**, **Awaiting approval**, **Scheduled**, or **Failed** — with the reason for any failure. Failed articles stay selected so you can try again. Click **Close** to return to the articles list.
