@@ -45,6 +45,8 @@ Use the following steps to add tags to an individual article or bulk add tags to
       1.  Click **Add Tag**.
       2. Choose the new tag from the dropdown and click **Apply**.
 
+When you add tags from the Bulk Actions pop up, the **Add Tags Results** dialog shows the outcome for each article — **Tags updated**, **Awaiting approval**, **Scheduled**, or **Failed** — with the reason for any failure. Failed articles stay selected so you can try again. Click **Close** to return to the articles list.
+
 ***
 
 ### Edit Tags on the Article Details Page <a href="#edit-tags-article-details" id="edit-tags-article-details"></a>
@@ -72,3 +74,5 @@ Use the following steps to remove tags on an individual article or bulk remove t
 4. In the Bulk Actions pop up, click **Remove Tags**.
 5. Choose the tag(s) you want to remove.
 6.  Click **Apply**.
+
+The **Remove Tags Results** dialog shows the outcome for each article — **Tags removed**, **Awaiting approval**, **Scheduled**, or **Failed** — with the reason for any failure. Failed articles stay selected so you can try again. Click **Close** to return to the articles list.

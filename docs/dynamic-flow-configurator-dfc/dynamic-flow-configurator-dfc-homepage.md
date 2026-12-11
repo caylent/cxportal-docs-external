@@ -61,7 +61,7 @@ Fields can point at other things in two ways. Choosing the right one is the most
 
 | | Reference | Amazon Connect Resource |
 | --- | --- | --- |
-| **Points to** | An item in another DFC entity | A live Amazon Connect resource: Queue, Contact Flow, Contact Flow Module, Prompt, Phone Number, or Lex Bot |
+| **Points to** | An item in another DFC entity | A live Amazon Connect resource: Queue, Contact Flow, Contact Flow Module, Prompt, Phone Number, Lex Bot, or User (Agent) |
 | **Owned by** | DFC | Amazon Connect |
 | **Use it for** | Things you manage inside DFC and reuse, such as a schedule shared by many destinations | Things Connect owns, such as the queue a destination sends contacts to |
 | **What DFC stores** | A link to the item; the item's primary key shows inline | Which resource to use; the resource itself is created and managed in Connect |

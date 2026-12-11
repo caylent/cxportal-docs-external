@@ -50,6 +50,8 @@ Each column has two tracks — **Top: Scheduled · Bottom: Actual**:
 - The scheduled track shows the planned activities (for example **Work**, **Break**, **Lunch**)
 - The actual track shows what the agent actually did (for example **Available**, **Break**, **Lunch**, **Offline**)
 
+Time out of adherence is marked, in the **Out of adherence / min** color, in a strip above the tracks. Hover a marked stretch, or move to it with the keyboard, to see **Out of adherence**, the reason for the event (or *Out of adherence* when no reason is recorded), and its time range.
+
 The legend defines the colors: **Productive**, **Non-productive**, **Offline**, and **Out of adherence / min**.
 
 ### Reviewing and Exporting Adherence Detail

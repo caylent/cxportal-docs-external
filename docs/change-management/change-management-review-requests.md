@@ -52,3 +52,15 @@ A request that is an individual record inside a bulk request shows a **Bulk** ba
 1. Select the checkbox on each request you want to act on (or use the select-all checkbox in the header row).
 2. Click **Approve Request** or **Reject Request** in the toolbar that appears.
 3. Click **Clear** to deselect without acting.
+
+## Exporting Change Requests
+
+You can download change requests as a CSV file.
+
+- To export every request in the table, click **Export All Change Requests** in the page header. The file contains the requests currently listed, after any filters, target search, or keyword search you have applied, in the order shown in the table.
+- To export only some requests, select the checkbox on each request (or use the select-all checkbox in the header row), then click **Export Record Details** in the toolbar that appears.
+
+The file is named `change-requests-export-<YYYY-MM-DD>.csv` and includes the columns **Change Type**, **Target**, **Description**, **Requester**, **Criticality**, **Date**, and **Status**. For a bulk request, **Change Type** includes the record count, for example *(Bulk: 4)*. Empty cells export as a dash (**—**).
+
+!!! info ""
+    **Export All Change Requests** appears once the list has loaded, and is unavailable when no requests match the current filters.
