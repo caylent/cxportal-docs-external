@@ -11,9 +11,9 @@ The **Time Off** page shows who is out, and which time-off requests are waiting 
 
 - The page opens on **All**: every pending request, whatever its dates, plus approved, denied, and cancelled leave from 90 days back to 90 days ahead. The other date ranges look ahead: **Today**, **Next 7d**, **Next 30d**, or a custom range on the calendar
 - The table opens on **Pending** requests only; click **Show all statuses** to list every status
-- **Pending** counts every pending request, whatever its dates; the date range limits which leave you see, not which decisions are waiting
-- Hours on the **Out today** and **Out in range** tiles count approved leave only, and are an estimate for requests that run past the window: Connect reports one total per request, so each request is split in proportion to how much of it falls inside
-- Connect publishes a request's hours only once the request is approved. A pending request shows an estimate from the agent's scheduled paid time, marked **est.**, where the schedule is published; a request denied before approval has no hours. When an approved request counted on the **Out today** or **Out in range** tile has no published hours, the tile reads *Hours not published yet* instead of a total
+- On **All**, **Pending** counts every pending request, whatever its dates. Under any other range, the page shows only the requests whose dates off overlap the range, pending requests included, and **Pending** counts only those
+- Hours on the **Out today** and **Out on selected dates** tiles count approved leave only, and are an estimate for requests that run past the window: Connect reports one total per request, so each request is split in proportion to how much of it falls inside
+- Connect publishes a request's hours only once the request is approved. A pending request shows an estimate from the agent's scheduled paid time, marked **est.**, where the schedule is published; where it is not, the request shows the time its dates span, marked **requested**, which is not the hours that will be deducted and is not added to any total. A request denied before approval has no hours. When an approved request counted on the **Out today** or **Out on selected dates** tile has no published hours, the tile reads *Hours not published yet* instead of a total
 - Dates and times are shown in the time zone the page's data is reported in (the instance's time zone)
 - Connect does not publish who approved or denied a request, so the page does not show it
 - The forecasted coverage chart reaches about a week ahead; requests after the last forecast day are in the table only
@@ -31,8 +31,8 @@ The tiles across the top of the page summarize the selected range:
 | Tile | What it shows |
 | --- | --- |
 | **Out today** | Agents on approved leave today, with their hours of leave beneath (or *No leave today*, or *Hours not published yet*). The information icon explains how the hours are counted. |
-| **Out in range** | Agents on approved leave across the selected range, with their hours (or *No leave in range*, or *Hours not published yet*). |
-| **Pending** | Requests waiting on a decision, subtitled **All dates**. |
+| **Out on selected dates** | Agents on approved leave across the selected range, with their hours (or *No leave on selected dates*, or *Hours not published yet*). |
+| **Pending** | Requests waiting on a decision, subtitled **All dates** on the **All** range and **In selected range** on any other range. |
 | **Approved**, **Denied**, **Cancelled** | Requests in each outcome, subtitled **In selected range**. |
 
 Tiles count agents, not requests: one agent with two requests is one agent off. Click **Pending**, **Approved**, **Denied**, or **Cancelled** to filter the table to that status, and click it again to clear the filter.
@@ -61,7 +61,7 @@ Headroom is shown for the whole contact center, or for one forecast or staffing 
 
 In the Filters panel:
 
-1. Under **Date range**, click **All**, **Today**, **Next 7d**, or **Next 30d**, or click **Custom** and pick a start and an end date.
+1. Under **Dates off**, click **All**, **Today**, **Next 7d**, or **Next 30d**, or click **Custom** and pick a start and an end date.
 2. Under **Group Filters**, click **+ Filter** to narrow to a team or other group. 
 3. Under **Agents**, type in **Search agents…** and select one or more agents.
 4. In the **Status** dropdown, select one or more statuses. The page opens with **Pending** selected. 
@@ -86,11 +86,11 @@ By default, pending requests come first, then approved, denied, and cancelled, w
 | --- | --- |
 | **Agent** | The agent's name, with their Connect username beneath when available. Click the name to open the agent's Agent 360 profile. |
 | **Category** | The leave category from Connect. |
-| **Dates** | The days the request covers. The year is left out for the current year. When leave starts or ends part-way through a day, the clock times show beneath the dates. |
-| **Duration** | The request's length in hours and minutes (for example 8h 30m). A pending request shows an estimate marked **est.** — hover it for *Estimated from the agent's scheduled paid time. Connect sets the exact figure when the request is approved.* Shows — when there is no figure; hover it for the reason: *Schedule not published for these dates, so no estimate is available.* (pending) or *Connect has not published hours for this request.* |
+| **Dates off** | The days the request covers. The year is left out for the current year. When leave starts or ends part-way through a day, the clock times show beneath the dates. |
+| **Duration** | The request's length in hours and minutes (for example 8h 30m). Hover the figure, or move to it with the keyboard, to see what it counts: Connect's hours read *Hours Connect deducted for this request.*, and a pending request's estimate, marked **est.**, reads *Scheduled paid time inside the request; unpaid breaks, lunches and unscheduled days aren't counted.* Where the request reports when its hours fall, the tooltip first lists the hours by day, in the instance's time zone. A pending request with no estimate shows the time its dates span, marked **requested** — hover it for *No published schedule covers these dates yet. This is the time requested, not the hours that will be deducted.* Shows — when there is no figure; hover it for the reason: *Schedule not published for these dates, so no estimate is available.* (pending) or *Connect has not published hours for this request.* |
 | **Status** | **Pending**, **Approved**, **Denied**, or **Cancelled**. |
 | **Submitted** | When the request was made. |
-| **Supervisor** | The supervisors of the agent's staffing group, one per line. Shows — when the agent has no staffing group or the group has no supervisor. Appears when requests carry staffing groups. |
+| **Supervisor** | The agent's supervisor, from the agent's **Supervisor** user tag in Amazon Connect. Shows — when the agent has no Supervisor tag. Appears when at least one agent in the table has a supervisor, whether or not requests carry staffing groups. |
 | **Decided** | When the request reached its current decision. Shows — while the request is pending or when Connect does not have the time. Appears only when the table has room for it. |
 | **Last changed** | When the request last changed in Connect. Appears only when the table has room for it. |
 | **Staffing group** | The agent's staffing group. Appears when requests carry staffing groups and the table has the most room. |
@@ -102,7 +102,7 @@ Click a column heading to sort by it, and click it again to reverse the order. R
 In the page header:
 
 - Click **Export CSV** to download every request under the current filters, in the table's order. A request without published hours has an empty duration cell; a pending request's estimate is in its own **estimated_duration_minutes** column. Each row also carries the agent's **staffing_group** and **supervisors** (separated by semicolons).
-- Click **Export PDF** to download the tiles, table, and **Forecast and coverage** section as a PDF; every group and the forecast section are opened for the capture. The first page lists the date range (on **All**, *All pending; decided <from> – <to>*) or the decided-on day, time zone, request count, grouping (*Grouped by: Staffing group*), and active filters.
+- Click **Export PDF** to download the tiles, table, and **Forecast and coverage** section as a PDF; every group and the forecast section are opened for the capture. The first page lists the **Dates off** range (on **All**, *All pending; decided <from> – <to>*) or the decided-on day, time zone, request count, grouping (*Grouped by: Staffing group*), and active filters.
 
 See [Exporting Workforce Management Data](wfm-reference.md#exporting-workforce-management-data).
 
@@ -111,7 +111,7 @@ See [Exporting Workforce Management Data](wfm-reference.md#exporting-workforce-m
 | Message | What it means |
 | --- | --- |
 | *Time off could not be loaded. Check your connection and try again.* | The request for the page's data failed. Click **Retry**. |
-| *No pending requests.* | Nothing is waiting on a decision in the default Pending view. Click **Show all statuses** to list approved, denied, and cancelled requests. |
+| *No pending requests.* | Nothing is waiting on a decision in the default Pending view. On a range other than **All**, the line beneath reads *None has dates off in the selected range.* — pending requests may exist outside the range. Click **Show all statuses** to list approved, denied, and cancelled requests. |
 | *No time off requests for this range.* | No requests fall in the selected range. Try a longer date range. |
 | *No requests match the active filters.* | Your filters exclude every request. Widen the selection or click **Clear all filters**. |
 | *No requests were decided on this day.* | Nothing was decided on the chosen **Decided on** day. |
