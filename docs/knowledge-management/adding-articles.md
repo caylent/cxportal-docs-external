@@ -137,7 +137,7 @@ The **Agent Feedback** card on the article details page lists the thumbs-up and 
 6. Click **Send reply**, or click **Cancel** to close the box without sending.
 
 !!! info ""
-    The **Reply** option appears only if you have the same permission that lets you edit articles [VERIFY: user-facing role name for the KM writer permission]. If the reply can't be sent, an error message appears and your reply stays in the box.
+    The **Reply** option appears only if you have the same permission that lets you edit articles. If the reply can't be sent, an error message appears and your reply stays in the box.
 
 ***
 
