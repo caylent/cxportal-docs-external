@@ -8,6 +8,8 @@ Columns: a selection checkbox, **Change Type**, **Bulk** (a Bulk (n) badge on bu
 
 **Item** names the specific item the change applies to, such as a phone number. Records without an item show a dash (**-**), and those sort to the end of the list when you sort by **Item**. A long item name is shortened in the cell — hover over it to see the full value.
 
+For a single DFC entity or item change (**Create Entity**, **Create Sub-Entity**, **Update Entity**, **Update Sub-Entity**, **Create Item**, or **Update Item**), hovering the target also shows an **Open in DFC** button, which opens that entity or item in DFC in a new tab. Updates always show the button; creates show it only when the record's status is **Original**. Deletes and bulk records don't show it. If your browser blocks the new tab, a notification reads *Allow pop-ups to open this in a new tab*. If the entity or item can't be found, a notification reads *Could not find this entity in DFC. It may have been renamed or deleted.* (or *item*).
+
 ## Filtering and Searching
 
 1. Use the **Filters** panel on the left to narrow the list:

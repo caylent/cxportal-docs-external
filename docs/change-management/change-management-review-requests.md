@@ -4,6 +4,8 @@ The **Change Requests** page lists submitted requests and their current status. 
 
 Columns: a selection checkbox, **Change Type**, **Bulk** (a **Bulk (n)** badge on bulk requests), **Target**, **Description**, **Requester**, **Criticality**, **Date**, **Status**, and a row actions menu. **Target** names the item the request applies to; hover it to copy it or to see the full value.
 
+For a single DFC entity or item change (**Create Entity**, **Create Sub-Entity**, **Update Entity**, **Update Sub-Entity**, **Create Item**, or **Update Item**), hovering the target also shows an **Open in DFC** button, which opens that entity or item in DFC in a new tab. Update requests always show the button; create requests show it only once their status is **Approved**, because until then the entity or item doesn't exist in DFC. Delete requests and bulk requests don't show it. If your browser blocks the new tab, a notification reads *Allow pop-ups to open this in a new tab*. If the entity or item can't be found, a notification reads *Could not find this entity in DFC. It may have been renamed or deleted.* (or *item*).
+
 ## Filtering and Searching
 
 1. Use the **Filters** panel on the left to narrow the list:
