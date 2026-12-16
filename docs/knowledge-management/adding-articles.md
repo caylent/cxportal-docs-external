@@ -20,6 +20,26 @@ On the articles page you can see all of the articles within your Knowledge Base 
 
 You can sort the list by **Article Title**, **Path**, **Knowledge Base**, **Association**, **Last Updated**, or **Modified By**, and by **Thumbs Up** or **Thumbs Down** when usage metrics are shown. To resize a column, drag the right edge of its header and double-click the edge to restore the column's default width.
 
+### Switch Between List and Card View
+
+The articles page has a **List view** and a **Card view**. Use the two view buttons to the right of the **Search Articles** box to switch between them. The list view is the table described above. The card view shows each article as a card, in up to three columns depending on the width of the page.
+
+Each card shows:
+
+* The article title. Click it to open the article. Hover a long title to read it in full.
+* The article's format and size, for example `PDF · 430.5Kb`.
+* **FLOW:** the associated contact flow, when the article has one, and **KB:** the Knowledge Base where the article resides.
+* **Summary:** the AI summary of the article contents.
+* The tags on the article.
+* **Modified** followed by the date the article was last changed, and the user who last updated it.
+* The thumbs-up and thumbs-down counts, when usage metrics are shown. Hover a count to see what it measures.
+
+The card view has no column headers, so you sort the cards from the sort button beside the view buttons. The button shows the current order, which is **Last updated (newest)** until you pick another. Open it and click **Title**, **Knowledge base**, **Association**, **Last updated**, or **Modified by**, or **Thumbs up** or **Thumbs down** when usage metrics are shown. Clicking an option repeatedly switches between ascending and descending order and then turns the sort off. Both views use the same sort order, but the cards can't be sorted by **Path**, so a **Path** sort is removed when you switch to the card view.
+
+If you have Admin permissions, each card has a checkbox, and clicking an empty area of the card also selects or clears it. The card's menu has the same actions as a row in the list view.
+
+Your choice of view, the articles you have selected, and where you scrolled to are kept when you open an article and return to the articles page. They are reset when you leave Knowledge Management.
+
 ***
 
 ## Limits and Constraints

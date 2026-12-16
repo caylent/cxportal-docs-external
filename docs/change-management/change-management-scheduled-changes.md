@@ -4,6 +4,8 @@ The **Scheduled Changes** page lists approved changes that have not executed yet
 
 Columns: **Change Type**, **Bulk** (a **Bulk (n)** badge on bulk changes), **Target**, **Description**, **Requester**, **Approver**, **Scheduled Date**, and a row actions menu. **Target** names the item the change applies to; hover it to copy it or to see the full value. A change that is one record inside a bulk operation carries a **Bulk** badge beside its target, and its row menu offers only **View bulk change**.
 
+For a scheduled update to a single DFC entity or item (**Update Entity**, **Update Sub-Entity**, or **Update Item**), hovering the target also shows an **Open in DFC** button, which opens that entity or item in DFC in a new tab. Scheduled creates don't show the button, because the entity or item doesn't exist in DFC until the change runs. If your browser blocks the new tab, a notification reads *Allow pop-ups to open this in a new tab*. If the entity or item can't be found, a notification reads *Could not find this entity in DFC. It may have been renamed or deleted.* (or *item*).
+
 ## Filtering and Searching
 
 1. Use the **Filters** panel on the left to narrow the list:

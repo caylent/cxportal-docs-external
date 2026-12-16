@@ -52,6 +52,8 @@ You can edit existing roles to change permissions at any time. To edit a role:
 6. (Optional) to view the Permissions Key, click the **hamburger menu** on the right side of the Save Changes button. This pulls up a list of all of the permissions and their descriptions.
 7. Click **Save Changes**.
 
+When you save or delete a role, CxPortal refreshes your own access, so a change to a role you hold applies to you right away.
+
 
 ***
 

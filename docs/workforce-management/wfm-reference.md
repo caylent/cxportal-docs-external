@@ -57,6 +57,7 @@ Day controls: **Previous day** / **Today** / **Pick a day** (last 90 days) / **N
 | **Show** | All · Scheduled · Out of adherence · Time off |
 | **Sort (Filters panel)** | Lowest adherence first · Highest adherence first · Name · Most events (rows with no adherence figure sort last in both adherence orders) |
 | **Timezone (Filters panel)** | Pacific (PT) · Mountain (MT) · Central (CT) · Eastern (ET) · UTC |
+| **Rows per page** | 20 (default) · 50 · 100, with *Showing 1–20 of N* and page controls under the list |
 
 **Ribbon legend:** Productive · Offline · Non-Productive · Not scheduled / Time Off · Out of adherence / min
 
@@ -85,8 +86,10 @@ Adherence and Schedule Conformance are the cards shown by default. Contacts Hand
 | **Scheduled Hours** | Total scheduled time for the day |
 | **Actual Hours** | Total actual time recorded |
 | **Adherence %** | Adherence for the day |
+| **Adherent Time** | Time in adherence for the day; — when the day has no adherence data |
+| **Non-adherent Time** | Time out of adherence for the day; — when the day has no adherence data |
 | **Conformance %** | Conformance for the day |
-| **Exception Count** | Number of exceptions |
+| **Exception Count** | Number of exceptions; *Not available* when there is no exception data for the day |
 | **Exception Types** | Exception descriptions |
 
 The table exports via **Export CSV** in the page header.
@@ -154,12 +157,12 @@ The Filters panel's + Filter menu (under Group Filters) offers these dimensions 
 - LOB
 - Team (hierarchy)
 - Region
-- Team (tag)
+- Team (tag) — in the + Filter menu, this and the instance's other Amazon Connect user tags are listed by tag key under **User Tags** 
 - Routing Profile
 - Staffing Group
 - Forecast Group
 
-Each value shows the number of agents matching it when the instance reports counts (for example L1_KY (13)); a missing count shows the bare label. A dimension whose values have not arrived yet is held back from the menu (**Loading filters…**), a dimension the instance reports no values for is listed and opens to **No values**, and an instance with no grouping data at all shows **No filters available**. Selected values appear as chips labelled dimension: value below the + Filter button, each with an ✕ remove button.
+Each value shows the number of agents matching it when the instance reports counts (for example L1_KY (13)); a missing count shows the bare label. A dimension whose values have not arrived yet is held back from the menu (**Loading filters…**), a dimension the instance reports no values for is listed and opens to **No values**, and an instance with no grouping data at all shows **No filters available**. Selected values appear as chips labelled dimension: value below the + Filter button, each with an ✕ remove button; a user tag's chip also names its category, for example User Tags › Role: Nurse. A chip restored from a remembered or linked selection shows the group's name, never its raw ID: while the group names are loading it shows the name saved with your preferences, or a loading placeholder when none was saved. It reads **Unavailable** when the lookup failed and no name was saved, and **Unknown group** when the instance no longer lists the group. PDF exports name the groups the same way.
 
 ## Remembered View Preferences
 
@@ -184,5 +187,5 @@ Where a page's address names a time zone, a filter, or a drill-in scope, the add
 - Scheduled activity types observed: **Work**, **Break**, **Lunch**
 - Actual status values observed: **Available**, **Break**, **Lunch**, **Offline**
 - Adherence is measured over agents with a measured day; agents with no status data for their scheduled time are reported as **No data** rather than averaged into the percentage
-- Adherence and conformance percentages show two decimals and are cut, not rounded — 82.699% reads 82.69%, so a figure just under 100% never reads 100%
+- Adherence and conformance percentages are rounded to two decimals, the way Amazon Connect's report prints them — 60.3269% reads 60.33% and 82.699% reads 82.70%
 - Conformance is uncapped and can read above 100% when an agent works beyond their scheduled time; the Schedule Conformance Trend axis grows past 100% rather than clipping such a day

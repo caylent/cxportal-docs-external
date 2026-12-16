@@ -25,7 +25,7 @@ The **Agent Scorecard** page shows per-agent adherence and activity KPIs for a d
 2. Select the agent from the matching results.
 3. In the Filters panel under **Range**, choose a date range: **Today**, **7d**, **30d**, or **Custom**. The Filters panel also offers a Routing Profile filter.
    - For **Custom**, click a start date in the calendar, then click an end date.
-4. (Optional) In the Filters panel's **Timezone** dropdown, choose the time zone to read the day in. The scorecard opens in the Amazon Connect instance's time zone, and your choice is remembered for your next visit. The Adherence Timeline's hours, segment details, and event markers all follow it, and **Today**, **7d**, and **30d** are counted in that time zone.
+4. (Optional) In the Filters panel's **Timezone** dropdown, choose the time zone to read the day in. The scorecard opens in the Amazon Connect instance's time zone, and your choice is remembered for your next visit. The Adherence Timeline's hours, segment details, and event markers all follow it, and **Today**, **7d**, and **30d** are counted in that time zone. The KPI cards, their per-day charts, the prior-period comparison, and the Adherence detail table's days are all worked out on that time zone's days, and the scorecard reloads when you change it.
 
 You can also land on this page with an agent pre-selected by following a drill-in link. When the agent list cannot load, the page reads *Agent directory unavailable — use a drill-in link to load a scorecard.*
 
@@ -37,13 +37,13 @@ The scorecard shows the two schedule-quality cards by default:
 - **Adherence** — The agent's adherence percentage for the selected range, with a change indicator against the prior period (from last day for **Today**, from last week for **7d**) and the total time in and out of adherence (for example 8h 32m in / 46h out). A per-day chart shows the daily adherence values across the range.
 - **Schedule Conformance** — The agent's conformance percentage. Shows **—** with *awaiting data* until conformance data is available. Its per-day chart leaves a gap for a day with no online time.
 
-Percentages and change indicators show two decimals and are cut, not rounded; a change of 0.00 shows as neutral, with no arrow.
+Percentages and change indicators are rounded to two decimals, the way Amazon Connect's report prints them; a change of 0.00 shows as neutral, with no arrow.
 
 Contacts Handled, Avg Handle Time, ACW, and Occupancy are still calculated for the range but are not shown unless they have been switched on for the selected instance. 
 
 ### Reading the Adherence Timeline
 
-The **Adherence Timeline** shows the range's overall adherence percentage and one column per day (or per hour when viewing **Today**). Where there are no scored minutes in the range, the header reads **Not scheduled**, **Time off**, **Not started**, or **Not tracked** instead of a percentage; hover the label for the explanation. These are the same labels the Team Scorecard ribbon uses — see [Rows With No Adherence Figure](wfm-team-scorecard.md#rows-with-no-adherence-figure).
+The **Adherence Timeline** shows the range's overall adherence percentage, the same figure as the **Adherence** card, and one column per day (or per hour when viewing **Today**). Where there are no scored minutes in the range, the header reads **Not scheduled**, **Time off**, **Not started**, or **Not tracked** instead of a percentage; hover the label for the explanation. These are the same labels the Team Scorecard ribbon uses — see [Rows With No Adherence Figure](wfm-team-scorecard.md#rows-with-no-adherence-figure).
 
 Each column has two tracks — **Top: Scheduled · Bottom: Actual**:
 
@@ -57,6 +57,6 @@ The legend defines the colors: **Productive**, **Non-productive**, **Offline**, 
 ### Reviewing and Exporting Adherence Detail
 
 1. Review the Adherence detail table below the timeline — it lists each day in the range.
-2. Review the columns: **Date**, **Scheduled Hours**, **Actual Hours**, **Adherence %**, **Conformance %**, **Exception Count**, and **Exception Types**. **Actual Hours** is the agent's online time as Connect reports it.
-3. In the page header, click **Export CSV** to download the table, one row per day in the range.
+2. Review the columns: **Date**, **Scheduled Hours**, **Actual Hours**, **Adherence %**, **Adherent Time**, **Non-adherent Time**, **Conformance %**, **Exception Count**, and **Exception Types**. **Actual Hours** is the agent's online time as Connect reports it. **Adherent Time** and **Non-adherent Time** show **—** for a day with no adherence data. **Exception Count** reads *Not available* when there is no exception data for the day, and **0** when there were no exceptions.
+3. In the page header, click **Export CSV** to download the table, one row per day in the range. Adherent and non-adherent time export as minutes, and an exception count that is *Not available* exports as an empty cell.
 4. (Optional) In the page header, click **Export PDF** to download the scorecard as a PDF. See [Exporting Workforce Management Data](wfm-reference.md#exporting-workforce-management-data).

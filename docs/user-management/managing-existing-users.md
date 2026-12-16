@@ -95,6 +95,7 @@ On the user detail page, click **Send Forgot Password Reminder**. For the detail
 3. Select the new role.
 4. Click **Change Role** to confirm, or **Cancel** to dismiss without changing the role.
 
+When you add or remove a role for another user, the **Add Role** and **Remove role** dialogs show the notice *Role changes can take up to 5 minutes to apply for this user.* The notice doesn't appear when you change your own roles, because your own access is updated right away. 
 ***
 
 ### Export the User List
