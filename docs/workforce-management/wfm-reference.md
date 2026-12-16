@@ -157,7 +157,7 @@ The Filters panel's + Filter menu (under Group Filters) offers these dimensions 
 - LOB
 - Team (hierarchy)
 - Region
-- Team (tag) — in the + Filter menu, this and the instance's other Amazon Connect user tags are listed by tag key under **User Tags** [VERIFY: whether the hierarchy and tag Team dimensions still read Team (hierarchy) / Team (tag) in the + Filter menu now that tags sit under User Tags]
+- Team (tag) — in the + Filter menu, this and the instance's other Amazon Connect user tags are listed by tag key under **User Tags** 
 - Routing Profile
 - Staffing Group
 - Forecast Group
