@@ -113,6 +113,17 @@ The **Queue Transcript** displays the customer-facing conversation, showing what
 
 ***
 
+### Tool & Citations
+
+The **Tool & Citations** tab lists the AI assistant's tool calls and the knowledge it cited. The tab is available when the contact has a Q in Connect session.
+
+Expand an entry to see its **Citations** list. When a cited article is in Knowledge Management and you have read access to Knowledge Management articles, the citation title is a link: click it to open the article in a new tab. Other citations show their title only.
+
+[VERIFY: Which citations resolve to a Knowledge Management article (for example, only knowledge bases managed through CxPortal Knowledge Management) — the matching is done by a backend lookup not visible in this diff.]
+
+
+***
+
 ### AI API Access
 
 Flow Analyzer is also available as an API, so you can let an AI assistant debug a contact's flow execution for you instead of clicking through the UI.
