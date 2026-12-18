@@ -78,4 +78,3 @@ Create a scheduled test for flows that matter most and send the results to the t
 
 ---
 
-[← Scheduling Flow Tests](scheduling-flow-tests.md) Â· [Overview](README.md)
