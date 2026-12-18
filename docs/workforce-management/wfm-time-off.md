@@ -19,7 +19,7 @@ The **Time Off** page shows who is out, and which time-off requests are waiting 
 - The forecasted coverage chart reaches about a week ahead; requests after the last forecast day are in the table only
 - Coverage is shown for the whole contact center, or for one forecast or staffing group; other filter selections show the agents-off chart instead
 - **Decided on** looks back up to 89 days and cannot pick a future day
-- The **Decided** and **Last changed** columns appear only when the table has room for them, and **Staffing group** needs more room still; collapse the Filters panel or widen the window to show them
+- The table shows all of its columns at every width; when they do not fit, scroll the table sideways. The **Agent** column stays pinned on the left and the column headings stay at the top as you scroll
 - **Headroom by forecast group** covers a year at most
 
 ## Step-by-Step Instructions
@@ -91,11 +91,11 @@ By default, pending requests come first, then approved, denied, and cancelled, w
 | **Status** | **Pending**, **Approved**, **Denied**, or **Cancelled**. |
 | **Submitted** | When the request was made. |
 | **Supervisor** | The agent's supervisor, from the agent's **Supervisor** user tag in Amazon Connect. Shows — when the agent has no Supervisor tag. Appears when at least one agent in the table has a supervisor, whether or not requests carry staffing groups. |
-| **Decided** | When the request reached its current decision. Shows — while the request is pending or when Connect does not have the time. Appears only when the table has room for it. |
-| **Last changed** | When the request last changed in Connect. Appears only when the table has room for it. |
-| **Staffing group** | The agent's staffing group. Appears when requests carry staffing groups and the table has the most room. |
+| **Decided** | When the request reached its current decision. Shows — while the request is pending or when Connect does not have the time. |
+| **Last changed** | When the request last changed in Connect. |
+| **Staffing group** | The agent's staffing group. Appears when requests carry staffing groups. |
 
-Click a column heading to sort by it, and click it again to reverse the order. Requests with no value in the sorted column, such as no time or no published duration, are listed last whichever way the column is sorted. To return to the default order, click **Default order** above the table.
+Click a column heading to sort by it, click it again to reverse the order, and click it a third time to return to the default order. Requests with no value in the sorted column, such as no time or no published duration, are listed last whichever way the column is sorted. To return to the default order, click **Default order** above the table.
 
 ### Exporting Time Off
 
