@@ -142,4 +142,3 @@ Use the buttons at the top right of the scenario to work with the scenario you h
 
 ---
 
-[← Registering and Editing Flows](registering-and-editing-flows.md) Â· [Overview](README.md) Â· [Managing Scenarios →](managing-scenarios.md)
