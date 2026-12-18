@@ -214,6 +214,18 @@ nav:
           - Investigating a Contact: flow-analyzer/investigating-a-contact.md
           - Reference: flow-analyzer/flow-analyzer-reference.md
           - Best Practices: flow-analyzer/flow-analyzer-best-practices.md
+      - Flow Tester:
+          - Overview: Flow Tester/overview.md
+          - Getting Started: Flow Tester/getting-started.md
+          - Registering and Editing Flows: Flow Tester/registering-and-editing-flows.md
+          - Creating and Editing Scenarios: Flow Tester/creating-and-editing-scenarios.md
+          - Managing Scenarios: Flow Tester/managing-scenarios.md
+          - Organizing Scenarios with Tags: Flow Tester/organizing-scenarios-with-tags.md
+          - Running Tests: Flow Tester/running-tests.md
+          - Review Test Results: Flow Tester/review-test-results.md
+          - Managing Personae: Flow Tester/managing-personae.md
+          - Scheduling Flow Tests: Flow Tester/scheduling-flow-tests.md
+          - Best Practices: Flow Tester/best-practices.md 
 
   - Customer Engagement:
       - Campaigns:
