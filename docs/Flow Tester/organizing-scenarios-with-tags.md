@@ -51,4 +51,3 @@ Click the **Flow actions** (⋯) button and select **Delete Tag**.
 
 ---
 
-[← Managing Scenarios](managing-scenarios.md) Â· [Overview](README.md) Â· [Running Tests →](running-tests.md)
