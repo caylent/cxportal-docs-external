@@ -79,4 +79,4 @@ When you view a run, you can see the scenario and results. If you have a test ru
 
 ---
 
-[← Organizing Scenarios with Tags](organizing-scenarios-with-tags.md) Â· [Overview](README.md) Â· [Reviewing Test Results →](reviewing-test-results.md)
+
