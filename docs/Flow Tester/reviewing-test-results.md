@@ -68,4 +68,4 @@ Click **Call Metrics** to expand a detailed breakdown of the call. A dash means 
 
 ---
 
-[← Running Tests](running-tests.md) Â· [Overview](README.md) Â· [Managing Personae →](managing-personae.md)
+
