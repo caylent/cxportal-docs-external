@@ -8,10 +8,9 @@ This page walks you through opening Flow Tester, finding your way around the wor
 2. In the left sidebar, click **Flow Insights** to expand it.
 3. Click **Flow Tester**.
 
-Flow Insights also contains **Flow Analyzer**, [**Flow Tester Personae**](managing-personae.md), and [**Schedule Flow Tests**](scheduling-flow-tests.md).
+Flow Insights also contains **Flow Analyzer**, [Flow Tester Personae](managing-personae.md), and [Schedule Flow Tests](scheduling-flow-tests.md).
 
-> [!NOTE]
-> Flow Tester works within the instance shown at the top of the page. If you manage more than one instance, confirm that the correct one is selected before you begin.
+**Note**: Flow Tester works within the instance shown at the top of the page. If you manage more than one instance, confirm that the correct one is selected before you begin.
 
 ## The Flow Tester Workspace
 
@@ -53,8 +52,7 @@ Try it: run an existing scenario and read the result.
 5. Wait for the run to finish. The scenario's verdict and confidence appear in the left-hand list.
 6. Read the transcript and the judge's reasoning.
 
-> [!NOTE]
-> Each test run places a real call or chat to the flow's number, so a run takes a few minutes to complete. A typical short call takes about two to three minutes.
+Each test run places a real call or chat to the flow's number, so a run takes a few minutes to complete. A typical short call takes about two to three minutes.
 
 ## What to Do Next
 
@@ -67,4 +65,4 @@ Now that you have run a scenario, here is what to do next:
 
 ---
 
-[← Overview](README.md) Â· [Overview](README.md) Â· [Registering and Editing Flows →](registering-and-editing-flows.md)
+
