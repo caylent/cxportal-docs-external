@@ -64,4 +64,3 @@ To stop testing a flow, click the **Flow actions** (⋯) button and select **Unr
 
 ---
 
-[← Getting Started with Flow Tester](getting-started.md) Â· [Overview](README.md) Â· [Creating and Editing Scenarios →](creating-and-editing-scenarios.md)
