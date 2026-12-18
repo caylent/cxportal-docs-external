@@ -78,4 +78,4 @@ You want a daily or weekly check of critical flows, with the results emailed to 
 
 ---
 
-[Getting Started with Flow Tester →](getting-started.md)
+
