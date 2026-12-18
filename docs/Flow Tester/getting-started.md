@@ -28,9 +28,9 @@ The **Scenarios** tab lists every scenario for the selected flow. The number bes
 
 | Column | What it shows |
 |---|---|
-| **Scenario** | The scenario name and its short description (the What Entity is Being Called? text). Click the name to open the scenario. |
+| **Scenario** | The scenario name and its short description. Click the name to open the scenario. |
 | **Tags** | The tags attached to the scenario |
-| **Last result** | The verdict of the most recent run and its date, or **Never run**. Click the result to open the run that produced it. |
+| **Last result** | The verdict of the most recent run and its date, or Never run. Click the result to open the run that produced it. |
 | **Language** | The language the Caller speaks |
 | **Version** | The latest version number of the scenario |
 | **Updated** | When the scenario was last updated and who updated it |
