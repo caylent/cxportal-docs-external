@@ -51,4 +51,4 @@ Click **Open menu** (⋯) at the end of a row to see the actions for that scenar
 
 ---
 
-[← Creating and Editing Scenarios](creating-and-editing-scenarios.md) Â· [Overview](README.md) Â· [Organizing Scenarios with Tags →](organizing-scenarios-with-tags.md)
+
