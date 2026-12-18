@@ -71,4 +71,4 @@ Use the toggle on a scheduled test's card to enable or disable it. A disabled sc
 
 ---
 
-[← Managing Personae](managing-personae.md) Â· [Overview](README.md) Â· [Flow Tester Best Practices →](best-practices.md)
+
