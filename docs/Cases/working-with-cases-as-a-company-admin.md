@@ -291,11 +291,13 @@ To access the Metrics Dashboard, navigate through the left sidebar menu:
 
 ## Filtering Dashboard Data
 
-The Metrics Dashboard provides two filters located in the upper-right area of the page. These filters control the data displayed across all summary cards, charts, and the Recent Cases table.
+The Metrics Dashboard provides two filters in a row above the summary cards: the Company Filter on the left and the Date Filter on the right. These filters control the data displayed across all summary cards, charts, and the Recent Cases table.
+
+When a company or date filter is set, a **Clear Filters** button appears next to the Company Filter. Click it to clear both the company and date filters.
 
 ### Company Filter
 
-The Company Filter is a dropdown labeled “All Companies” by default. It allows you to narrow all dashboard metrics to a single company or view data across all companies.
+The Company Filter is a button labeled **Filter by Company**. It allows you to narrow all dashboard metrics to a single company or view data across all companies. When a company is selected, the button shows a count badge of **1**.
 
 1. Click the dropdown to open the list of available companies.
 2. Use the **Search Company…** text box at the top of the dropdown to quickly find a company by name.

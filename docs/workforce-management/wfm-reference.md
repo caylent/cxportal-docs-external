@@ -83,12 +83,12 @@ Adherence and Schedule Conformance are the cards shown by default. Contacts Hand
 | Column | Description |
 | --- | --- |
 | **Date** | The day |
-| **Scheduled Hours** | Total scheduled time for the day |
-| **Actual Hours** | Total actual time recorded |
 | **Adherence %** | Adherence for the day |
 | **Adherent Time** | Time in adherence for the day; — when the day has no adherence data |
 | **Non-adherent Time** | Time out of adherence for the day; — when the day has no adherence data |
 | **Conformance %** | Conformance for the day |
+| **Scheduled Hours** | Total scheduled time for the day |
+| **Actual Hours** | Total actual time recorded |
 | **Exception Count** | Number of exceptions; *Not available* when there is no exception data for the day |
 | **Exception Types** | Exception descriptions |
 
