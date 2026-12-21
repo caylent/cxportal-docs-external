@@ -64,7 +64,6 @@ To generate again, click **Generate** and confirm **Replace what was generated?*
 4. When the call ends, the page reads **Call recorded.** with a player for the recording (*Preparing recording…* until it is ready). Click **Retry** to call again.
 5. Click **Generate**. Generating from the call writes who is being called, the Caller Facts, the goal, the script, the end point, the rules, and the judgement criteria. The name is filled in only if it is empty.
 
-[VERIFY: Whether the browser asks for microphone permission before the first call, and what the page shows if it is refused — not visible in this diff.]
 
 ### Upload a Call
 
