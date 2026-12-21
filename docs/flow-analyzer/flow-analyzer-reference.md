@@ -119,8 +119,6 @@ The **Tool & Citations** tab lists the AI assistant's tool calls and the knowled
 
 Expand an entry to see its **Citations** list. When a cited article is in Knowledge Management and you have read access to Knowledge Management articles, the citation title is a link: click it to open the article in a new tab. Other citations show their title only.
 
-[VERIFY: Which citations resolve to a Knowledge Management article (for example, only knowledge bases managed through CxPortal Knowledge Management) — the matching is done by a backend lookup not visible in this diff.]
-
 
 ***
 
