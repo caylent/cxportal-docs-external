@@ -1,16 +1,16 @@
 # Managing Scenarios
 
-Use the **Scenarios** tab to find, filter, run, tag, copy, export, import, and delete the scenarios for a flow.
+Use the **Scenarios** tab to find, filter, run, tag, copy, export, import, and delete the scenarios for a suite.
 
 ## Before You Begin
 
-- Select a flow on the **Flow Tester** page
-- The flow must have at least one scenario to use the row and bulk actions
+- Select a suite on the **Flow Tester** page
+- The suite must have at least one scenario to use the row and bulk actions
 
 ## Finding Scenarios
 
 1. In the left sidebar, go to **Flow Insights** > **Flow Tester**.
-2. Select the flow from the **Flow** list.
+2. Select the suite from the **Suite** list.
 3. Type in **Search Scenarios** to search by name.
 4. To sort, click a column heading such as **Scenario**, **Last result**, **Language**, **Version**, or **Updated**.
 5. To filter, click **Show filters** and select values under **Tags** or **Languages**. Click **Clear Filters** to reset.
@@ -35,7 +35,7 @@ Click **Open menu** (⋯) at the end of a row to see the actions for that scenar
 
 ## Importing Scenarios
 
-1. Click the **Flow actions** (⋯) button.
+1. Click the **Suite actions** (⋯) button.
 2. Select **Import Scenarios**.
 3. Follow the prompts to choose the file to import.
 
@@ -47,7 +47,7 @@ Click **Open menu** (⋯) at the end of a row to see the actions for that scenar
 | Problem | Cause | Solution |
 |---|---|---|
 | The row and bulk actions are unavailable | No scenario is selected | Select one or more scenarios first |
-| A scenario you expect is missing | A search or filter is applied, or a different flow is selected | Click **Clear Filters**, clear the search box, and check the **Flow** list |
+| A scenario you expect is missing | A search or filter is applied, or a different suite is selected | Click **Clear Filters**, clear the search box, and check the **Suite** list |
 
 ---
 
