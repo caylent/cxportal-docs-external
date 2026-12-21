@@ -1,6 +1,6 @@
 # Flow Tester
 
-Flow Tester is a testing tool in CxPortal that lets you validate your Amazon Connect contact flows by placing automated test calls and chats against them. You describe a caller in a scenario, run it against a registered flow, and review the transcript, audio, call metrics, and an AI judge's pass, partial, or fail verdict.
+Flow Tester is a testing tool in CxPortal that lets you validate your Amazon Connect contact flows by placing automated test calls and chats against them. You describe a caller in a scenario, run it against a suite, and review the transcript, audio, call metrics, and an AI judge's pass, partial, or fail verdict.
 
 Use Flow Tester whenever you change a flow's logic or update an AI prompt. Build a set of scenarios for each flow and rerun them as the flow evolves to catch regressions before your customers do.
 
@@ -25,26 +25,26 @@ New here? Start with [Getting Started with Flow Tester](getting-started.md).
 
 | Term | Definition |
 |---|---|
-| **Flow** | A registered Amazon Connect contact flow, reached by a phone number or by web chat. Every scenario, tag, and test run belongs to exactly one flow. |
+| **Suite** | What Flow Tester tests: a phone number (the number the Caller dials) that is attached to the Amazon Connect contact flow you want to test, or a contact flow directly for web chat. Every scenario, tag, and test run belongs to exactly one suite. |
 | **Scenario** | A test case. It defines who the Caller believes it has phoned, what it knows, what it says and does, when it hangs up, and how the call is judged. |
 | **Caller** | The automated participant that places the test call or chat and follows the scenario. |
 | **Judge** | The AI that grades the finished call against the scenario's judgement criteria and reports how certain it is of the result. |
 | **Persona** | An optional character the Caller portrays throughout a call, with its own language, identity, response behavior, personality traits, and voice. |
-| **Test Run** | One execution of one or more scenarios against a flow. Each scenario in a run has its own transcript and verdict. |
+| **Test Run** | One execution of one or more scenarios against a suite. Each scenario in a run has its own transcript and verdict. |
 | **Verdict** | The judge's result for a scenario: Pass, Partial, or Fail. Runs can also report an error or cancellation. |
 | **Tag** | A colored label you attach to scenarios so you can filter them and run them together. |
-| **Scheduled Test** | A saved set of scenarios and personae across one or more flows that runs automatically on a schedule and emails the results. |
+| **Scheduled Test** | A saved set of scenarios and personae across one or more suites that runs automatically on a schedule and emails the results. |
 
 ## Prerequisites and Permissions
 
 Before you begin:
 
-- The flow you want to test must be registered in Flow Tester (see [Registering and Editing Flows](registering-and-editing-flows.md)).
+- The contact flow you want to test must have a suite in Flow Tester (see [Creating and Editing Suites](registering-and-editing-flows.md)).
 - The flow must be reachable by a phone number (voice) or by web chat.
 
 ## What You Can Do
 
-- Register the flows you want to test → [Registering and Editing Flows](registering-and-editing-flows.md)
+- Create a suite for each contact flow you want to test → [Creating and Editing Suites](registering-and-editing-flows.md)
 - Write scenarios that describe a caller and how to judge the call → [Creating and Editing Scenarios](creating-and-editing-scenarios.md)
 - Organize, filter, duplicate, export, and delete scenarios → [Managing Scenarios](managing-scenarios.md)
 - Label scenarios with tags and run them together → [Organizing Scenarios with Tags](organizing-scenarios-with-tags.md)

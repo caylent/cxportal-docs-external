@@ -2,7 +2,7 @@
 
 The **Scheduled Changes** page lists approved changes that have not executed yet.
 
-Columns: **Change Type**, **Bulk** (a **Bulk (n)** badge on bulk changes), **Target**, **Description**, **Requester**, **Approver**, **Scheduled Date**, and a row actions menu. **Target** names the item the change applies to; hover it to copy it or to see the full value. A change that is one record inside a bulk operation carries a **Bulk** badge beside its target, and its row menu offers only **View bulk change**.
+Columns: **Change Type**, **Bulk** (a **Bulk (n)** badge on bulk changes), **Target**, **Description**, **Requester**, **Approver**, **Scheduled Date**, and a row actions menu. A change back carries a **Change back** label under its **Change Type** (see [Scheduling a Change Back](#scheduling-a-change-back)). **Target** names the item the change applies to; hover it to copy it or to see the full value. A change that is one record inside a bulk operation carries a **Bulk** badge beside its target, and its row menu offers only **View bulk change**.
 
 For a scheduled update to a single DFC entity or item (**Update Entity**, **Update Sub-Entity**, or **Update Item**), hovering the target also shows an **Open in DFC** button, which opens that entity or item in DFC in a new tab. Scheduled creates don't show the button, because the entity or item doesn't exist in DFC until the change runs. If your browser blocks the new tab, a notification reads *Allow pop-ups to open this in a new tab*. If the entity or item can't be found, a notification reads *Could not find this entity in DFC. It may have been renamed or deleted.* (or *item*).
 
@@ -39,6 +39,23 @@ The target search counts as one active filter, and **Refresh data** reloads its 
 4. Click **Cancel** to cancel the scheduled change, or **Close** to leave it scheduled.
 
 > **Warning:** Cancelling a scheduled change means it will not execute at its scheduled date.
+
+## Scheduling a Change Back
+
+A change back is a scheduled change that undoes a pending scheduled change at a later date and time.
+
+1. In the left sidebar, click **Change Management** > **Scheduled Changes**.
+2. Click the row menu (**Open menu**) on the change, then click **Change back**.
+3. In the **Change back** dialog, set **Schedule change back for** to a date and time. It must be after the current scheduled date of the change, to the minute; otherwise the helper text *Must be after the current scheduled date* turns red.
+4. (Optional) Enter a **Description (Optional)**.
+5. Click **Schedule**, or **Cancel** to close the dialog without scheduling.
+
+When the change back is scheduled, a notification reads *Change back scheduled* and the list refreshes. The change back appears in the list with a **Change back** label under its **Change Type**. If it can't be scheduled, a notification reads *Failed to change back*.
+
+The dialog also shows **Priority** as **Medium**. You can't change it.
+
+!!! info ""
+    **Change back** appears only if you have Change Management admin permission [VERIFY: the user-facing name of the `gracl-admin` permission that shows this action]. It isn't offered on a change that is itself a change back, or on a single record inside a bulk change. It's disabled on a change that already has a pending change back.
 
 ## Exporting Scheduled Changes
 

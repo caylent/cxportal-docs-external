@@ -4,14 +4,14 @@ A scenario describes one test call or chat: who the Caller believes it has phone
 
 ## Before You Begin
 
-- Select a flow on the **Flow Tester** page (see [Getting Started with Flow Tester](getting-started.md))
+- Select a suite on the **Flow Tester** page (see [Getting Started with Flow Tester](getting-started.md))
 - Decide the single behavior you want to confirm, for example "the caller checks an order status" or "the caller asks for a human agent"
 - Gather any details the Caller will need to give the flow, such as an account number or date of birth
 
 ## Creating a Scenario
 
 1. In the left sidebar, go to **Flow Insights** > **Flow Tester**.
-2. Select the flow from the **Flow** list.
+2. Select the suite from the **Suite** list.
 3. Click **Add Scenario**.
 4. Enter a **Name**. You can use up to 200 characters.
 5. Select a **Language**: **English (US)**, **Spanish (US)**, or **French (France)**. Choose a language that the flow supports. The caller will only speak the language specified in the scenario.
@@ -48,7 +48,7 @@ Click **Generate** to have Flow Tester read the selected flow in your Amazon Con
 - Generated text appears in purple until you change it
 
 > [!NOTE]
-> If **Generate** is unavailable, the page explains why, for example when the flow's phone number does not exist in the selected instance.
+> If **Generate** is unavailable, the page explains why, for example when the suite's phone number does not exist in the selected instance.
 
 ### Script
 
@@ -103,7 +103,7 @@ Call settings belong to the scenario, not to the test run. All of them are optio
 > [!NOTE]
 > Set **Agent silence timeout** to 30 seconds or more. Silence is measured between finished utterances, so a short value can cut off a long prompt.
 
-For chat flows, you can also set contact attributes: key-value pairs that are set on the contact when each chat starts, so the flow can branch on them as $.Attributes.key. You can add up to 50 attributes. Keys use letters, digits, - and _ (up to 128 characters), and values can be up to 1,024 characters.
+For chat suites, you can also set contact attributes: key-value pairs that are set on the contact when each chat starts, so the flow can branch on them as $.Attributes.key. You can add up to 50 attributes. Keys use letters, digits, - and _ (up to 128 characters), and values can be up to 1,024 characters.
 
 ## Reviewing the Caller Prompt
 
@@ -135,7 +135,7 @@ Use the buttons at the top right of the scenario to work with the scenario you h
 | Problem | Cause | Solution |
 |---|---|---|
 | **Save** is unavailable | A required field is empty | Complete the name, what entity is being called, end point, and judgement criteria |
-| **Generate** is unavailable | The flow's phone number does not exist in the selected instance | Edit the flow and choose a number from the instance, or write the script manually |
+| **Generate** is unavailable | The suite's phone number does not exist in the selected instance | Edit the suite and choose a number from the instance, or write the script manually |
 | Warning about an identifier when you save | A script line spells out a number or code that no Caller Fact holds | Add a Caller Fact for that value |
 | The Caller speaks the wrong language | A script line is written in a different language than the scenario | Rewrite the line in the scenario's language |
 | The call ends before the flow finishes speaking | **Agent silence timeout** is too short | Increase it to at least 30 seconds |

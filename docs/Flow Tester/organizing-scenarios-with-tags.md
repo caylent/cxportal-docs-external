@@ -4,20 +4,20 @@ Tags are colored labels that you attach to scenarios so you can filter them and 
 
 ## Before You Begin
 
-- Select a flow on the **Flow Tester** page
-- Tags belong to a flow. Each flow can have up to 20 custom tags, and each scenario can carry up to 10 tags. There are four default tags including Happy path, Negative path, Edge case, and Adversarial.
+- Select a suite on the **Flow Tester** page
+- Tags belong to a suite. Each suite can have up to 100 custom tags, and each scenario can carry up to 10 tags. There are four default tags including Happy path, Negative path, Edge case, and Adversarial.
 
 ## Creating a Tag
 
 1. In the left sidebar, go to **Flow Insights** > **Flow Tester**.
-2. Click the **Flow actions** (⋯) button, then select **Create Tag**.
+2. Click the **Suite actions** (⋯) button, then select **Create Tag**.
 3. Enter a **Name** (up to 48 characters).
-4. Select a **Colour**. Choose **Auto** to use the color that this flow uses least, or pick one of the available colors.
+4. Select a **Colour**. Choose **Auto** to use the color that this suite uses least, or pick one of the available colors.
 5. (Optional) Enter a **Description** (up to 280 characters).
 6. Click **Create Tag**.
 
 > [!NOTE]
-> The dialog shows how many of the 20 custom tags your flow has used.
+> The dialog shows how many of the 100 custom tags your suite has used.
 
 ## Adding or Removing Tags on Scenarios
 
@@ -42,7 +42,7 @@ You can also add tags while editing a scenario by clicking **Add tags** or **Edi
 
 ## Deleting a Tag
 
-Click the **Flow actions** (⋯) button and select **Delete Tag**.
+Click the **Suite actions** (⋯) button and select **Delete Tag**.
 
 ## Related Tasks
 

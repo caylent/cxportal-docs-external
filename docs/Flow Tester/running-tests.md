@@ -4,18 +4,18 @@ A test run places the Caller's calls or chats to your flow and records the resul
 
 ## Before You Begin
 
-- You have a flow selected and at least one saved scenario (see [Creating and Editing Scenarios](creating-and-editing-scenarios.md))
+- You have a suite selected and at least one saved scenario (see [Creating and Editing Scenarios](creating-and-editing-scenarios.md))
 - If you want to run with personae, at least one enabled persona exists (see [Managing Personae](managing-personae.md))
 
 ## Running Scenarios
 
 1. In the left sidebar, go to **Flow Insights** > **Flow Tester**.
-2. Select the flow from the **Flow** list.
+2. Select the suite from the **Suite** list.
 3. On the **Scenarios** tab, select the checkbox beside each scenario you want to run.
 4. Click **Run Tests**. You can also click **Run** in the bulk toolbar.
 5. In the **Run Tests** dialog, review the **Scenarios** list. You can search it, click **Filter by tag**, or click **Select all**. You can select up to 200 scenarios.
 6. (Optional) For each scenario, use the version list to choose a specific version. The default is **Latest**.
-7. (Optional) Enter a **Run name**, for example Nightly regression or billing flow.
+7. (Optional) Enter a **Run name**, for example Nightly regression or billing suite.
 8. (Optional) Turn on **Persona** and select the personae to use (see [Running with Personae](#running-with-personae)).
 9. (Optional) Select a **Repeat** count from **Repeat 1×** to **Repeat 10×**.
 10. Click the **Run** button, which shows the number of scenarios, for example **Run 1 scenario**.
@@ -46,13 +46,13 @@ After you start a run, open it from the **Test Runs** tab to watch progress. In-
 
 | Status | Meaning |
 |---|---|
-| **Queued** | The scenario is waiting for a free line. Scenarios queue when the flow's **Max concurrent calls** limit is reached. |
+| **Queued** | The scenario is waiting for a free line. Scenarios queue when the suite's **Max concurrent calls** limit is reached. |
 | **In Progress** | The scenario is on a call or chat right now, or is being analyzed and judged after it ends. |
 | **Completed** | The run has finished and every scenario has a result. |
 
 ## Test Runs Tab
 
-The **Test Runs** tab lists every run for the selected flow.
+The **Test Runs** tab lists every run for the selected suite.
 
 | Column | What it shows |
 |---|---|
@@ -74,7 +74,7 @@ When you view a run, you can see the scenario and results. If you have a test ru
 | Problem | Cause | Solution |
 |---|---|---|
 | **Run Tests** is unavailable | No scenario is selected | Select one or more scenarios |
-| Scenarios stay **Queued** | The flow's **Max concurrent calls** limit is reached | Wait for lines to free up, or raise the limit in [**Edit Flow**](registering-and-editing-flows.md#editing-a-voice-flow) |
+| Scenarios stay **Queued** | The suite's **Max concurrent calls** limit is reached | Wait for lines to free up, or raise the limit in [**Edit Suite**](registering-and-editing-flows.md#editing-a-voice-suite) |
 | A persona does not appear in the list | The persona is disabled or its language does not match | Enable the persona or select a persona of the scenario's language |
 
 ---
