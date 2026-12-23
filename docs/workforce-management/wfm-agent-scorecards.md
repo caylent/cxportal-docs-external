@@ -13,7 +13,7 @@ The **Agent Scorecard** page shows per-agent adherence and activity KPIs for a d
 - Schedule Conformance shows awaiting data until conformance data is available for the range
 - Change indicators apply to Today (vs. last day) and 7d (vs. last week) only
 - The contact-timing KPI cards (Contacts Handled, Avg Handle Time, ACW, Occupancy) are hidden by default and are switched on per instance
-- Custom ranges are bound by the 90-day history retention
+- Custom ranges reach back 30 days, today included, because Connect recalculates adherence only 30 days back. The calendar disables older days, and a link whose range starts earlier is held at the oldest day
 - **Export CSV** downloads the Adherence detail table only, not the KPI cards or timeline; use **Export PDF** for the whole page
 - The **Timezone** dropdown appears only once the Range control does, which is after an agent is selected
 

@@ -17,6 +17,7 @@ The **Agent Status** page shows live agent status, distribution, and schedule ad
 - Filter dimensions depend on the grouping data configured for the instance — not every instance offers every dimension
 - The Adherence (today) panel and the Adherence chips appear on today's view only, and only once at least one agent has an adherence reading
 - Adherence filtering is applied across the whole roster rather than only the visible page
+- While adherence is still loading for the whole roster, an adherence filter or an **Adherence %** or **% of day completed** sort shows *Loading adherence for every agent…* above the table instead of reporting an empty match; if the load fails, the line reads *Adherence could not be loaded for every agent. Trying again.*
 - The **Adherence %** and **% of day completed** columns, and the sort options for them, appear on today's view only
 - **Adherence %** is blank for an agent the adherence data does not cover, and names the reason instead of a percentage where the agent's window scored nothing
 - **% of day completed** is blank when nothing is rostered for the agent, when the whole day is time off, or when the roster total needed to work it out is not in the response 
@@ -26,7 +27,7 @@ The **Agent Status** page shows live agent status, distribution, and schedule ad
 - Days run midnight to midnight in the Amazon Connect instance's time zone, not your browser's. The day you view, today's live view, the out-of-adherence figures, and the CSV and PDF exports all use that zone, and the page has no time zone picker
 - On a previous day the live columns (In status, Next (scheduled), and the contact count) and the Prev/Next pager are replaced by a day summary — the page does not refresh itself and the day arrives as a single response
 - Group Filters on a previous day use today's group membership; the historical endpoint cannot filter by group
-- Previous days are bounded by the 90-day agent-interval retention, and some instances cannot serve them at all
+- Previous days reach back 30 days, today included: **Pick a day** disables older days, the previous-day arrow is disabled on the oldest day, and a link to an older day opens on the oldest day. Some instances cannot serve previous days at all
 
 ## Step-by-Step Instructions
 

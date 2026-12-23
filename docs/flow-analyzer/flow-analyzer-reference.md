@@ -70,6 +70,15 @@ Each log entry includes the contact flow name, block type, and the block identif
 
 **Note:** Navigation between the canvas and Flow Logs works in both directions, even when the log list is searched or filtered. Clicking a block on the canvas jumps to its log entry: if an active search is hiding that entry, Flow Analyzer clears the search automatically so the entry becomes visible and expands. Clicking a log entry’s title focuses the matching block on the canvas, regardless of how the list is currently filtered. A Set contact attributes block that writes several attributes is one block on the canvas: clicking it jumps to the first of its log entries, and clicking any of those entries focuses that block.
 
+#### Unparseable Log Lines
+
+When a flow log line is not valid JSON, Flow Analyzer shows a placeholder for it in time order instead of leaving it out:
+
+* **On the canvas**, the line appears as a dashed warning node titled **Unparseable log line**, with the reason it could not be read and a box holding its raw text. It has no flow name or duration and does not count as a visit to a block. A block followed by an unparseable line shows no duration, because the time may belong to the line that could not be read.
+* **In Flow Logs**, the entry has a warning icon, the title **Unparseable log line**, and the subtitle *Couldn't parse this log line:* followed by the start of the raw text. Expand it to read the raw line. The entry has no link to Amazon Connect. Long lines are cut short on screen; copying the entry gives the full text.
+* **At the top of Flow Logs**, a notice reads *1 log line couldn't be parsed.* (or *n log lines couldn't be parsed.*) when lines were skipped, and *Flow logs were truncated, so later events may be missing.* when the logs were cut short.
+* **In the Problems tab**, unparseable lines are not reported as failures or slow blocks. Instead, one low-severity item reads *n flow log lines couldn't be parsed* and points to the first of them. A delay problem whose gap contains unparseable lines says so, for example *The gap includes 1 log line that couldn't be parsed*.
+
 
 ***
 
