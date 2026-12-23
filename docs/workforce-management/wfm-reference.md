@@ -34,7 +34,7 @@ The table is paginated at 100 agents per page (Showing 1–100 of N agents · Pr
 | **How the day went** | Team adherence · Observed time · Agents with data (n of m) · Unobserved (only when some time was unobserved) |
 | Per-agent table | One row per agent, one column per status used that day, **Other** when statuses were folded into it, and **Adherence**; an agent with nothing recorded reads *No activity recorded for this day* |
 
-Day controls: **Previous day** / **Today** / **Pick a day** (last 90 days) / **Next day**. The previous-day view does not refresh itself and has no pager.
+Day controls: **Previous day** / **Today** / **Pick a day** (last 30 days, today included) / **Next day**. The previous-day view does not refresh itself and has no pager.
 
 ## Team Scorecard Reference
 
@@ -43,6 +43,7 @@ Day controls: **Previous day** / **Today** / **Pick a day** (last 90 days) / **N
 | KPI | Description |
 | --- | --- |
 | **Team Adherence Today** | Team-wide adherence percentage for the selected day (Team Adherence for Range for past days) |
+| **Team Conformance Today** | Team-wide schedule conformance percentage for the selected day (Team Conformance for Range for past days); — when Connect has no figure |
 | **On Schedule Now** | Agents currently on schedule / agents with schedules |
 | **Out of Adherence** | Agents currently out of adherence |
 | **Time Off** | Agents on time off |
@@ -52,7 +53,7 @@ Day controls: **Previous day** / **Today** / **Pick a day** (last 90 days) / **N
 
 | Control | Options |
 | --- | --- |
-| **Range (Filters panel)** | Today · Pick a day (calendar) · previous/next day arrows |
+| **Range (Filters panel)** | Today · Pick a day (calendar, last 30 days, today included) · previous/next day arrows |
 | **Zoom** | Full range · 1 hour · 2 hours · 4 hours · 8 hours · Custom (drag) |
 | **Show** | All · Scheduled · Out of adherence · Time off |
 | **Sort (Filters panel)** | Lowest adherence first · Highest adherence first · Name · Most events (rows with no adherence figure sort last in both adherence orders) |
@@ -61,13 +62,13 @@ Day controls: **Previous day** / **Today** / **Pick a day** (last 90 days) / **N
 
 **Ribbon legend:** Productive · Offline · Non-Productive · Not scheduled / Time Off · Out of adherence / min
 
-Each ribbon row, top to bottom: **Adherence/min · Scheduled · Actual**.
+Each ribbon row, top to bottom: **Adherence/min · Scheduled · Actual**. The **Adherence & Conformance** column at the end of each row shows **Adh** and, beneath it, **Conf** (— when Connect has no conformance figure).
 
 Stream health reports data freshness: time since the last event, how many agents are reporting recently, and how many have intervals in the selected range. A freshness label shows Live, Stream stale, or Historical.
 
 ## Agent Scorecard Reference
 
-**Date ranges:** **Today** (hourly timeline, compared to last day) · **7d** (daily timeline, compared to last week) · **30d** · **Custom** (calendar start and end date), chosen in the Filters panel under Range. A Routing Profile filter is also available in the Filters panel, as is a **Timezone** dropdown that appears alongside Range.
+**Date ranges:** **Today** (hourly timeline, compared to last day) · **7d** (daily timeline, compared to last week) · **30d** · **Custom** (calendar start and end date, within the last 30 days), chosen in the Filters panel under Range. A Routing Profile filter is also available in the Filters panel, as is a **Timezone** dropdown that appears alongside Range.
 
 **KPI cards**
 
@@ -102,7 +103,9 @@ The table exports via **Export CSV** in the page header.
 
 **Statuses:** **Pending** · **Approved** · **Denied** · **Cancelled** (shown in neutral grey — a withdrawn request is not a refusal)
 
-**Filters panel:** **Dates off** (All · Today · Next 7d · Next 30d · Custom) · **Decided on** (Today · Pick a day, up to 89 days back) · **Group Filters** · **Agents** · **Status** · **Category**
+**Calendar:** a month grid between the summary tiles and the table, counting approved and pending agents per day under the page's filters; clicking a day filters the table to it. Hidden on a **Decided on** day.
+
+**Filters panel:** **Dates off** (All · Today · Next 7d · Next 30d · Custom) · **Decided on** (Today · Pick a day, up to 89 days back) · **Timezone** · **Group Filters** · **Agents** · **Status** · **Category**
 
 **Forecast and coverage** (closed on arrival, below the table): the per-day chart — **Forecasted coverage per day** where the forecast reaches the range, otherwise **Agents off per day**; clicking a day filters the table to it — and **Headroom by forecast group** (**Day** · **Approved** · **Pending (est.)** · **Headroom** · **If pending approved**).
 
@@ -115,7 +118,7 @@ Agent Status, Team Scorecard, Agent Scorecard, Forecast, Capacity, and Schedulin
 | Page | Export CSV contents |
 | --- | --- |
 | **Agent Status** | One row per agent under the current filters and sort, across the whole roster (today), or the day summary's per-agent table (previous day) |
-| **Team Scorecard** | One row per agent the ribbon lists |
+| **Team Scorecard** | One row per agent the ribbon lists, including **conformance_pct** |
 | **Agent Scorecard** | One row per day of the Adherence detail table |
 | **Forecast, Capacity, and Scheduling** | One row per 15-minute interval of the rolling 12-hour plan; the coverage heat-map is not exported |
 | **Program Dashboard** | One row per Group Performance group |
@@ -145,7 +148,7 @@ Metric labels across Workforce Management carry an information icon. Clicking it
 | Page | Labels with an information icon |
 | --- | --- |
 | **Agent Status** | Adherence · Today (summary heading); **Next (scheduled)** and the adherence column heading in the agent table |
-| **Team Scorecard** | Team Adherence Today (Team Adherence for Range) · On Schedule Now |
+| **Team Scorecard** | Team Adherence Today (Team Adherence for Range) · Team Conformance Today (Team Conformance for Range) · On Schedule Now |
 | **Forecast, Capacity, and Scheduling** | Forecasted Agents · Scheduled Agents · Forecast vs Scheduled · Volume Forecast · Occupancy · Available Agents · Scheduled vs Available · Understaffed windows (banner) |
 | **Program Dashboard** | Total Agents Active · Scheduled Adherence · Schedule Conformance · Adherence % · Conformance % · the Group Performance status column |
 | **Time Off** | Out today · Out on selected dates (how the hours are counted) |
@@ -162,11 +165,11 @@ The Filters panel's + Filter menu (under Group Filters) offers these dimensions 
 - Staffing Group
 - Forecast Group
 
-Each value shows the number of agents matching it when the instance reports counts (for example L1_KY (13)); a missing count shows the bare label. A dimension whose values have not arrived yet is held back from the menu (**Loading filters…**), a dimension the instance reports no values for is listed and opens to **No values**, and an instance with no grouping data at all shows **No filters available**. Selected values appear as chips labelled dimension: value below the + Filter button, each with an ✕ remove button; a user tag's chip also names its category, for example User Tags › Role: Nurse. A chip restored from a remembered or linked selection shows the group's name, never its raw ID: while the group names are loading it shows the name saved with your preferences, or a loading placeholder when none was saved. It reads **Unavailable** when the lookup failed and no name was saved, and **Unknown group** when the instance no longer lists the group. PDF exports name the groups the same way.
+Each value shows the number of agents matching it when the instance reports counts (for example L1_KY (13)); a missing count shows the bare label. A dimension whose values have not arrived yet is held back from the menu (**Loading filters…**), a dimension the instance reports no values for is listed and opens to **No values**, and an instance with no grouping data at all shows **No filters available**. Selected values appear as chips labelled dimension: value below the + Filter button, each with an ✕ remove button; a user tag's chip also names its category, for example User Tags › Role: Nurse. A chip restored from a remembered or linked selection shows the group's name, never its raw ID: while the group names are loading it shows the name saved with your preferences, or a loading placeholder when none was saved. It reads **Unavailable** when the lookup failed and no name was saved, and **Unknown group** when the instance no longer lists the group. A chip for the agents with no value for a dimension, such as one carried over from the Program Dashboard's Unassigned row, reads **Unassigned**. PDF exports name the groups the same way.
 
 ## Remembered View Preferences
 
-Agent Status, Team Scorecard, Agent Scorecard, Forecast, Capacity and Scheduling, and the Program Dashboard remember the time zone and group filters you last used, and Agent Status also remembers the ordering. Time Off remembers the group filters, leave categories, and table ordering. Preferences are held per viewer, per Amazon Connect instance, and per page, so switching instance switches preferences with it. Unlike the other preferences, the time zone you pick is shared: choosing one on any Workforce Management page carries it to the other pages for you on that instance. Team Scorecard also remembers the **Show** selection, the **Sort** order, and the agents you searched for.
+Agent Status, Team Scorecard, Agent Scorecard, Forecast, Capacity and Scheduling, and the Program Dashboard remember the time zone and group filters you last used, and Agent Status also remembers the ordering. Time Off remembers the time zone, group filters, leave categories, and table ordering. Preferences are held per viewer, per Amazon Connect instance, and per page, so switching instance switches preferences with it. Unlike the other preferences, the time zone you pick is shared: choosing one on any Workforce Management page carries it to the other pages for you on that instance. Team Scorecard also remembers the **Show** selection, the **Sort** order, and the agents you searched for.
 
 Where a page's address names a time zone, a filter, or a drill-in scope, the address wins over the remembered preference — a shared link shows its recipient what the sender saw. Pages that carry no preference yet open in the instance's default time zone, and in the browser's time zone where the instance names none.
 

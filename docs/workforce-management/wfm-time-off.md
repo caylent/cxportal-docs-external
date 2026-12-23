@@ -14,7 +14,7 @@ The **Time Off** page shows who is out, and which time-off requests are waiting 
 - On **All**, **Pending** counts every pending request, whatever its dates. Under any other range, the page shows only the requests whose dates off overlap the range, pending requests included, and **Pending** counts only those
 - Hours on the **Out today** and **Out on selected dates** tiles count approved leave only, and are an estimate for requests that run past the window: Connect reports one total per request, so each request is split in proportion to how much of it falls inside
 - Connect publishes a request's hours only once the request is approved. A pending request shows an estimate from the agent's scheduled paid time, marked **est.**, where the schedule is published; where it is not, the request shows the time its dates span, marked **requested**, which is not the hours that will be deducted and is not added to any total. A request denied before approval has no hours. When an approved request counted on the **Out today** or **Out on selected dates** tile has no published hours, the tile reads *Hours not published yet* instead of a total
-- Dates and times are shown in the time zone the page's data is reported in (the instance's time zone)
+- Dates and times are shown in the time zone chosen in the Filters panel's **Timezone** dropdown. The page opens in the time zone you last chose on a Workforce Management page, or in the instance's time zone when you have not chosen one
 - Connect does not publish who approved or denied a request, so the page does not show it
 - The forecasted coverage chart reaches about a week ahead; requests after the last forecast day are in the table only
 - Coverage is shown for the whole contact center, or for one forecast or staffing group; other filter selections show the agents-off chart instead
@@ -36,6 +36,15 @@ The tiles across the top of the page summarize the selected range:
 | **Approved**, **Denied**, **Cancelled** | Requests in each outcome, subtitled **In selected range**. |
 
 Tiles count agents, not requests: one agent with two requests is one agent off. Click **Pending**, **Approved**, **Denied**, or **Cancelled** to filter the table to that status, and click it again to clear the filter.
+
+### Reading the Calendar
+
+Between the summary tiles and the requests table, a month calendar shows how many agents are off on each day of the selected range. Each day shows an approved count (for example *12 approved*) and a pending count, outlined with a dashed border, for agents whose only leave that day is pending. An agent with approved and pending leave on the same day counts as approved only, and denied and cancelled requests are not counted.
+
+- The counts follow the page's **Status**, **Agents**, group, and category filters, so on the default Pending view the calendar counts pending agents only. Click **Show all statuses** to count approved leave too.
+- Today's date is highlighted. Use the previous and next month arrows to move through the range; days outside the range are muted.
+- Click a day to narrow the table to it. The table reads *Showing requests on <day>* with a **Clear** link; click the day again or **Clear** to remove it.
+- The calendar is hidden while you review requests by **Decided on**.
 
 ### Reading the Per-Day Chart
 
@@ -62,13 +71,14 @@ Headroom is shown for the whole contact center, or for one forecast or staffing 
 In the Filters panel:
 
 1. Under **Dates off**, click **All**, **Today**, **Next 7d**, or **Next 30d**, or click **Custom** and pick a start and an end date.
-2. Under **Group Filters**, click **+ Filter** to narrow to a team or other group. 
-3. Under **Agents**, type in **Search agents…** and select one or more agents.
-4. In the **Status** dropdown, select one or more statuses. The page opens with **Pending** selected. 
-5. In the **Category** dropdown, select one or more leave categories. The list is searchable and always offers every category in the range.
-6. To reset every filter, click **Clear Filters** at the top of the panel.
+2. Under **Timezone**, choose the time zone the page reads in. The range bounds, the calendar, the day filter, the table's dates, and the exports all follow it.
+3. Under **Group Filters**, click **+ Filter** to narrow to a team or other group. 
+4. Under **Agents**, type in **Search agents…** and select one or more agents.
+5. In the **Status** dropdown, select one or more statuses. The page opens with **Pending** selected. 
+6. In the **Category** dropdown, select one or more leave categories. The list is searchable and always offers every category in the range.
+7. To reset every filter, click **Clear Filters** at the top of the panel.
 
-When a status filter is active, a line above the table reads, for example, *Showing Pending only*. On the default Pending view the line ends in **Show all statuses**, which lists every status; once you choose statuses yourself, it ends in a **Clear** link that removes just that filter. The group filters, categories, and table order are remembered for your next visit; the date range, statuses, and agents are kept in the page address, so a copied link shows its recipient the same view.
+When a status filter is active, a line above the table reads, for example, *Showing Pending only*. On the default Pending view the line ends in **Show all statuses**, which lists every status; once you choose statuses yourself, it ends in a **Clear** link that removes just that filter. The time zone, group filters, categories, and table order are remembered for your next visit, and the time zone you choose carries to the other Workforce Management pages; the date range, statuses, agents, and time zone are kept in the page address, so a copied link shows its recipient the same view.
 
 ### Reviewing Requests Decided on a Day
 
@@ -87,7 +97,7 @@ By default, pending requests come first, then approved, denied, and cancelled, w
 | **Agent** | The agent's name, with their Connect username beneath when available. Click the name to open the agent's Agent 360 profile. |
 | **Category** | The leave category from Connect. |
 | **Dates off** | The days the request covers. The year is left out for the current year. When leave starts or ends part-way through a day, the clock times show beneath the dates. |
-| **Duration** | The request's length in hours and minutes (for example 8h 30m). Hover the figure, or move to it with the keyboard, to see what it counts: Connect's hours read *Hours Connect deducted for this request.*, and a pending request's estimate, marked **est.**, reads *Scheduled paid time inside the request; unpaid breaks, lunches and unscheduled days aren't counted.* Where the request reports when its hours fall, the tooltip first lists the hours by day, in the instance's time zone. A pending request with no estimate shows the time its dates span, marked **requested** — hover it for *No published schedule covers these dates yet. This is the time requested, not the hours that will be deducted.* Shows — when there is no figure; hover it for the reason: *Schedule not published for these dates, so no estimate is available.* (pending) or *Connect has not published hours for this request.* |
+| **Duration** | The request's length in hours and minutes (for example 8h 30m). Hover the figure, or move to it with the keyboard, to see what it counts: Connect's hours read *Hours Connect deducted for this request.*, and a pending request's estimate, marked **est.**, reads *Scheduled paid time inside the request; unpaid breaks, lunches and unscheduled days aren't counted.* Where the request reports when its hours fall, the tooltip first lists the hours by day, in the page's time zone. A pending request with no estimate shows the time its dates span, marked **requested** — hover it for *No published schedule covers these dates yet. This is the time requested, not the hours that will be deducted.* Shows — when there is no figure; hover it for the reason: *Schedule not published for these dates, so no estimate is available.* (pending) or *Connect has not published hours for this request.* |
 | **Status** | **Pending**, **Approved**, **Denied**, or **Cancelled**. |
 | **Submitted** | When the request was made. |
 | **Supervisor** | The agent's supervisor, from the agent's **Supervisor** user tag in Amazon Connect. Shows — when the agent has no Supervisor tag. Appears when at least one agent in the table has a supervisor, whether or not requests carry staffing groups. |
@@ -102,7 +112,7 @@ Click a column heading to sort by it, click it again to reverse the order, and c
 In the page header:
 
 - Click **Export CSV** to download every request under the current filters, in the table's order. A request without published hours has an empty duration cell; a pending request's estimate is in its own **estimated_duration_minutes** column. Each row also carries the agent's **staffing_group** and **supervisors** (separated by semicolons).
-- Click **Export PDF** to download the tiles, table, and **Forecast and coverage** section as a PDF; every group and the forecast section are opened for the capture. The first page lists the **Dates off** range (on **All**, *All pending; decided <from> – <to>*) or the decided-on day, time zone, request count, grouping (*Grouped by: Staffing group*), and active filters.
+- Click **Export PDF** to download the tiles, calendar, table, and **Forecast and coverage** section as a PDF; every group and the forecast section are opened for the capture. The first page lists the **Dates off** range (on **All**, *All pending; decided <from> – <to>*) or the decided-on day, time zone, request count, grouping (*Grouped by: Staffing group*), and active filters.
 
 See [Exporting Workforce Management Data](wfm-reference.md#exporting-workforce-management-data).
 
