@@ -66,7 +66,7 @@ Create a scheduled test for flows that matter most and send the results to the t
 
 ## Performance and Scaling
 
-- Set **Max concurrent calls** on the flow so test calls do not overwhelm a phone line. Extra scenarios queue until a line is free.
+- Set **Maximum Suite Concurrency** on the flow so test calls do not overwhelm a phone line. Extra scenarios queue until a line is free. For flows on your Amazon Connect instance, keep **Maximum Instance Concurrency** below 100% so tests do not take every line from real callers.
 - Check the total number of tests shown in a scheduled test before you save it
 - Use **Repeat** to measure how consistently a flow handles a scenario, and keep repeat counts low for large suites
 
