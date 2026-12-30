@@ -53,6 +53,7 @@ After your Knowledge Base is created, you can add articles. You can add a single
 4. Select a Knowledge Base to add the articles.
 5. Drag and drop files into the content box or browse your computer and choose files to upload.
 6. Click **Upload Files**.
+7. Review the result for each file, then click **View Articles** or **Close**. For details on the upload queue, progress, cancelling, and retrying files, see [Adding Articles](adding-articles.md).
 
 !!! info ""
     **Note:** The file size limit for articles is 1 MB.

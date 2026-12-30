@@ -93,7 +93,7 @@ When the **Documentation** or **Interactive Demos** list has more than four link
 
 #### Welcome to a Module
 
-The first time you open a module that has built-in help, a welcome window introduces the module, and it may play a short video. Click **Let's Go** to close the welcome. The help panel stays open behind it so you can keep exploring. The welcome appears once per module, so you won't see it again for that module after you close it.
+The first time you open a module that has built-in help, the help panel opens on its own. A welcome card at the top of the panel introduces the module. If you click, scroll, or move focus inside the panel, it stays open. Otherwise it closes after about 8 seconds (it waits while you're active on the page or the browser tab is in the background), and a tip titled **Educational resources** appears on the **Product Documentation** icon: "Find help articles, videos and walkthroughs here." The tip also appears if you close the panel before using it. Click the close button on the tip, or press **Esc**, to dismiss it. This happens once per module, so the panel won't open on its own again for that module.
 
 To turn a help video's sound off or on, click the speaker button in the upper right corner of the video. Your choice applies to every help video, and CxPortal remembers it in your browser the next time you open one. Muting or unmuting with the player's own volume control does the same.
 

@@ -87,11 +87,18 @@ Use the following steps to add multiple articles to a Knowledge Base:
 2. On the left menu, expand **Knowledge Management** and then click **Articles**.
 3. In the upper right corner of the screen, click **Actions**.
 4. Click **Upload Multiple Files**.
-5. Select a Knowledge Base destination from the dropdown.
-6. Drag and drop files into the box or browse files on your computer.
-7. Click **Upload Files**.
+5. Under **Files Destination**, select a Knowledge Base from the dropdown.
+6. Under **Upload Content**, drag and drop files into the box or browse files on your computer. Supported formats are .docx, .pdf, .txt, and .html, with a size limit of 1 MB per file.
+7. Review the files in the **Upload Queue**. You can sort the queue by **Article Title**, **File Type**, or **Size**, click **Add More Files** to add files, or click the trash icon on a row to remove that file. A file with a problem shows an error or warning icon next to its name; hover over or focus the icon to read the full message. If you add 100 or more files, a warning tells you that large batches may take a few minutes.
+8. Click **Upload Files**.
+9. While the files upload, the **Progress** card shows the overall percentage, how many files have finished out of the total, and the name of the last file uploaded. To stop the upload, click **Cancel**. Files that have already finished uploading are still added; the rest are marked **Cancelled**.
+10. When the upload finishes, review the summary. It shows **Bulk upload completed** (or **Bulk upload completed with errors**), the number of files that **Succeeded** and **Failed** (and **Cancelled**, if any), and a status for each file: **Uploaded**, **Awaiting approval**, **Scheduled**, **Failed**, or **Cancelled**. Hover over the icon next to a failed file's status to see why it failed.
+11. To try a failed or cancelled file again, click **Retry** on its row.
+12. Click **View Articles** to open the articles list filtered to the Knowledge Base you uploaded to, or click **Close**.
 
-If some files in the batch can't be confirmed, the other files in the batch are still processed. A notification names the files that could not be confirmed ("Could not confirm *file name*"), and each of those files is marked with an error and its reason in the upload list. The dialog stays open so you can review them; click **Close** when you're done. The dialog closes on its own only when every file uploads successfully.
+If you close the dialog while files are still uploading, you are asked to confirm (**Close upload?**). Click **Close Anyway** to cancel the remaining uploads and close the dialog, or **Keep Uploading** to stay. You can't close the dialog while the uploads are being confirmed or while a retry is running.
+
+If some files in the batch can't be confirmed, the other files in the batch are still processed. A notification names the files that could not be confirmed ("Could not confirm *file name*"), and each of those files is marked **Failed** in the summary, with its reason in the icon next to its status. The dialog stays open after every upload so you can review the results; click **Close** when you're done.
 
 ***
 

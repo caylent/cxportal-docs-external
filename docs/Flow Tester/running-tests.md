@@ -46,7 +46,7 @@ After you start a run, open it from the **Test Runs** tab to watch progress. In-
 
 | Status | Meaning |
 |---|---|
-| **Queued** | The scenario is waiting for a free line. Scenarios queue when the flow's **Max concurrent calls** limit is reached. |
+| **Queued** | The scenario is waiting for a free line. Scenarios queue when the flow's **Maximum Suite Concurrency** limit is reached, or when your Amazon Connect instance has no free line or chat. In that case the result shows *Waiting for a free line on your Connect instance*. |
 | **In Progress** | The scenario is on a call or chat right now, or is being analyzed and judged after it ends. |
 | **Completed** | The run has finished and every scenario has a result. |
 
@@ -74,7 +74,7 @@ When you view a run, you can see the scenario and results. If you have a test ru
 | Problem | Cause | Solution |
 |---|---|---|
 | **Run Tests** is unavailable | No scenario is selected | Select one or more scenarios |
-| Scenarios stay **Queued** | The flow's **Max concurrent calls** limit is reached | Wait for lines to free up, or raise the limit in [**Edit Flow**](registering-and-editing-flows.md#editing-a-voice-flow) |
+| Scenarios stay **Queued** | The flow's **Maximum Suite Concurrency** limit is reached, or your Amazon Connect instance is full | Wait for lines to free up, or raise **Maximum Suite Concurrency** or **Maximum Instance Concurrency** in [**Edit Flow**](registering-and-editing-flows.md#setting-concurrency) |
 | A persona does not appear in the list | The persona is disabled or its language does not match | Enable the persona or select a persona of the scenario's language |
 
 ---
